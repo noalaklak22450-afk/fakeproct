@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service · Protector Bot</title>
+<meta property="og:title" content="Terms of Service · Protector Bot" />
+<meta property="og:description" content="Terms governing the use of Protector Bot." />
+<meta name="theme-color" content="#ff2e43" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #090405; --bg-2: #13080a; --card: #190c0f; --border: #33171b;
+    --text: #f8ecee; --muted: #a38388; --accent: #ff2e43; --accent-2: #ff5e3a;
+  }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+  nav {
+    border-bottom: 1px solid var(--border); padding: 16px 24px;
+    display: flex; justify-content: space-between; align-items: center;
+    position: sticky; top: 0; backdrop-filter: blur(14px);
+    background: rgba(9,4,5,.85); z-index: 10;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  .brand-mark {
+    width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    box-shadow: 0 0 20px rgba(255,46,67,.4); font-size: 15px;
+  }
+  nav a { color: var(--muted); text-decoration: none; font-size: 14px; transition: color .2s; }
+  nav a:hover { color: var(--text); }
+  h1 { font-size: 40px; letter-spacing: -1px; margin: 40px 0 8px; }
+  .updated { color: var(--muted); font-size: 13.5px; margin-bottom: 36px; }
+  h2 { font-size: 20px; margin: 36px 0 12px; color: var(--accent); letter-spacing: -.3px; }
+  p, li { color: var(--muted); font-size: 15px; margin-bottom: 12px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  strong { color: var(--text); }
+  a.inline { color: var(--accent); }
+  .callout {
+    background: var(--card); border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px; padding: 16px 20px; margin: 20px 0;
+  }
+  .callout p { margin: 0; }
+  footer { border-top: 1px solid var(--border); padding: 28px 24px; color: var(--muted); font-size: 13px; text-align: center; }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand"><span class="brand-mark">🛡</span> Protector</div>
+  <a href="index.html">← Back to home</a>
+</nav>
+
+<div class="wrap">
+  <h1>Terms of Service</h1>
+  <div class="updated">Last updated: December 30, 2026</div>
+
+  <div class="callout">
+    <p><strong>Short version:</strong> Protector Bot is provided as-is for Discord server owners. Don't use it to harm people, don't use it to attack other servers, and understand that you're responsible for what you enable on your own server.</p>
+  </div>
+
+  <h2>1. Acceptance</h2>
+  <p>By adding Protector Bot ("the Bot", "Protector") to a Discord server, or by using the website at this domain, you agree to these Terms of Service ("Terms"). If you do not agree, do not use the Bot or the website.</p>
+
+  <h2>2. What Protector does</h2>
+  <p>Protector is a Discord security bot that provides raid prevention, anti-nuke protection, bot quarantine, member verification, spam filtering, and server backups. The Bot acts only within the permissions that a Discord server's owner has granted it, and only on servers where it has been explicitly invited.</p>
+
+  <h2>3. Permitted use</h2>
+  <p>You may use Protector for:</p>
+  <ul>
+    <li>Protecting your own Discord server or a server you administrate with the owner's consent.</li>
+    <li>Moderation, server structure management, and member safety.</li>
+    <li>Diagnostic and backup purposes on servers you control.</li>
+  </ul>
+
+  <h2>4. Prohibited use</h2>
+  <p>You may <strong>not</strong> use Protector to:</p>
+  <ul>
+    <li>Attack, raid, spam, deface, or mass-destroy any Discord server you do not own and have explicit permission to operate on.</li>
+    <li>Violate <a class="inline" href="https://discord.com/terms" target="_blank">Discord's Terms of Service</a> or <a class="inline" href="https://discord.com/guidelines" target="_blank">Community Guidelines</a>.</li>
+    <li>Harass, threaten, or target individuals, including through webhook spam, mass mentions, or impersonation.</li>
+    <li>Bypass Discord's rate limits, anti-spam systems, or safety features.</li>
+    <li>Distribute malware, execute unauthorized scripts, or perform denial-of-service activity of any kind.</li>
+    <li>Automate punitive actions (mass-ban, mass-delete, rename-server, etc.) against servers outside your ownership.</li>
+  </ul>
+  <p>We reserve the right to revoke access to the Bot, ban associated Discord accounts, or report activity to Discord without notice, if we observe prohibited use.</p>
+
+  <h2>5. Your responsibilities</h2>
+  <p>You are responsible for:</p>
+  <ul>
+    <li>The configuration you apply to your server (via <code>,config</code> or any command).</li>
+    <li>Every action the Bot takes under your server's permissions.</li>
+    <li>Verifying that the Bot's role is positioned correctly (above roles it needs to manage) before enabling protection features.</li>
+    <li>Complying with any local laws that apply to you.</li>
+  </ul>
+
+  <h2>6. Backups and restoration</h2>
+  <p>Protector stores periodic snapshots of server structure (channel names, role names, permissions) so it can rebuild a server after an attack. <strong>Backups are not guaranteed to be complete</strong>, and restoration may not perfectly reproduce message history, member lists, or webhook URLs. Do not rely on Protector as your only backup solution.</p>
+
+  <h2>7. Availability</h2>
+  <p>Protector is provided on a best-effort basis. The Bot may be offline, rate-limited, or unable to act for reasons outside our control (Discord API outages, hosting downtime, permission changes). We make no uptime guarantee.</p>
+
+  <h2>8. Limitation of liability</h2>
+  <p>Protector is provided <strong>"as is"</strong>, without warranty of any kind. To the maximum extent permitted by law, the operators of Protector are not liable for any indirect, incidental, or consequential damages, including lost server data, banned accounts, lost members, or Discord-side sanctions arising from use of the Bot.</p>
+
+  <h2>9. Termination</h2>
+  <p>You may stop using Protector at any time by removing the Bot from your server. We may terminate your access at any time, for any reason, including violation of these Terms.</p>
+
+  <h2>10. Changes to these Terms</h2>
+  <p>We may update these Terms from time to time. Continued use of the Bot after changes means you accept the new Terms.</p>
+
+  <h2>11. Contact</h2>
+  <p>For questions about these Terms, open an issue on our <a class="inline" href="https://discord.gg/Qcgn9yNRH6" target="_blank">support server</a>.</p>
+</div>
+
+<footer>
+  Protector · Discord security bot · <a href="privacy.html">Privacy Policy</a>
+</footer>
+</body>
+</html>
