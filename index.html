@@ -3,7 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Protector · Discord security bot</title>
+<title>Protector Bot · Discord security bot</title>
+
+<!-- Discord Embed / Open Graph Metadata -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Protector Bot" />
+<meta property="og:description" content="Stops raids, neutralizes nukes, quarantines every new bot, and restores your server automatically. Free, multilingual, ready in a minute — 20+ modules, 4 languages, structure backups every 10 minutes." />
+<meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect width='1200' height='630' fill='%23090405'/%3E%3Crect width='1200' height='10' fill='%23ff2e43'/%3E%3Crect x='80' y='210' width='8' height='230' fill='%23ff2e43'/%3E%3Ctext x='110' y='270' font-family='Segoe UI,Arial,sans-serif' font-size='84' font-weight='700' fill='%23f8ecee'%3EProtector Bot%3C/text%3E%3Ctext x='110' y='345' font-family='Segoe UI,Arial,sans-serif' font-size='36' fill='%23ff2e43'%3EDiscord security bot%3C/text%3E%3Ctext x='110' y='410' font-family='Segoe UI,Arial,sans-serif' font-size='26' fill='%23a38388'%3ERaids stopped. Nukes neutralized. Bots quarantined.%3C/text%3E%3Ctext x='110' y='450' font-family='Segoe UI,Arial,sans-serif' font-size='24' fill='%23a38388'%3EFree · 20+ modules · backups every 10 min%3C/text%3E%3C/svg%3E" />
+<meta property="og:site_name" content="Protector" />
+<meta name="theme-color" content="#ff2e43" />
+
+<!-- Twitter Fallback -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Protector Bot" />
+<meta name="twitter:description" content="Stops raids, neutralizes nukes, quarantines every new bot, and restores your server automatically." />
+
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   :root {
@@ -127,7 +141,6 @@
   .hero-stats strong { display: block; font-size: 22px; letter-spacing: -.4px; font-variant-numeric: tabular-nums; }
   .hero-stats span { font-size: 12.5px; color: var(--muted); }
 
-  /* tilt card */
   .tilt-card {
     background: var(--card); border: 1px solid var(--border);
     border-radius: 18px; padding: 20px; position: relative;
@@ -167,46 +180,6 @@
   .status-chip { flex: 1; text-align: center; font-size: 11.5px; padding: 8px; border-radius: 9px; background: var(--bg-2); color: var(--muted); border: 1px solid var(--border); transition: border-color .2s, color .2s; }
   .status-chip.on { color: var(--green); border-color: rgba(46,230,157,.3); }
   .status-chip:hover { border-color: var(--accent); color: var(--text); }
-
-  /* discord embed */
-  .discord-embed {
-    background: #2b2d31; border-radius: 8px; padding: 14px 16px 14px 20px;
-    position: relative; margin-top: 16px; border-left: 4px solid var(--accent);
-    font-family: "gg sans", "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    box-shadow: 0 4px 12px rgba(0,0,0,.35);
-  }
-  .discord-embed .embed-author {
-    display: flex; align-items: center; gap: 8px; margin-bottom: 8px;
-    font-size: 13px; font-weight: 600; color: #f2f3f5;
-  }
-  .discord-embed .embed-avatar {
-    width: 24px; height: 24px; border-radius: 50%;
-    background: linear-gradient(135deg, var(--accent), var(--accent-2));
-    display: grid; place-items: center; font-size: 12px; color: #fff;
-  }
-  .discord-embed .embed-verified {
-    display: inline-grid; place-items: center; width: 14px; height: 14px;
-    background: #5865f2; border-radius: 50%; font-size: 9px; color: #fff;
-  }
-  .discord-embed .embed-title {
-    font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 6px;
-  }
-  .discord-embed .embed-desc {
-    font-size: 13px; color: #b5bac1; line-height: 1.45; margin-bottom: 10px;
-  }
-  .discord-embed .embed-fields {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px;
-  }
-  .discord-embed .embed-field-title {
-    font-size: 12px; font-weight: 600; color: #f2f3f5; margin-bottom: 2px;
-  }
-  .discord-embed .embed-field-value {
-    font-size: 12px; color: #b5bac1;
-  }
-  .discord-embed .embed-footer {
-    font-size: 11px; color: #949ba4; padding-top: 8px;
-    border-top: 1px solid rgba(255,255,255,.06);
-  }
 
   section { padding: 84px 0; position: relative; }
   .sec-head { max-width: 640px; margin-bottom: 46px; }
@@ -407,39 +380,6 @@
         <div class="status-chip on">Anti-nuke · Active</div>
         <div class="status-chip on" id="backup-chip">Backup · 4 min ago</div>
       </div>
-
-      <!-- Discord embed preview -->
-      <div class="discord-embed">
-        <div class="embed-author">
-          <span class="embed-avatar">🛡</span>
-          Protector Bot
-          <span class="embed-verified">✓</span>
-        </div>
-        <div class="embed-title">Protector · Discord security bot</div>
-        <div class="embed-desc">
-          Stops raids, neutralizes nukes, quarantines every new bot, and restores your server automatically.
-          Free, multilingual, ready in a minute — 20+ modules, 4 languages, structure backups every 10 minutes.
-        </div>
-        <div class="embed-fields">
-          <div>
-            <div class="embed-field-title">Protection</div>
-            <div class="embed-field-value">Anti-raid · Anti-nuke · Anti-spam</div>
-          </div>
-          <div>
-            <div class="embed-field-title">Setup</div>
-            <div class="embed-field-value">/autoconfig · /config · /diagnostic</div>
-          </div>
-          <div>
-            <div class="embed-field-title">Backups</div>
-            <div class="embed-field-value">Every 10 minutes · full restore</div>
-          </div>
-          <div>
-            <div class="embed-field-title">Languages</div>
-            <div class="embed-field-value">EN · FR · ES · DE</div>
-          </div>
-        </div>
-        <div class="embed-footer">Protector · Server protection · 11 809 servers protected</div>
-      </div>
     </div>
   </div>
 </header>
@@ -464,4 +404,27 @@
   <div class="wrap">
     <div class="sec-head">
       <div class="sec-kicker">Features</div>
-      <h2>
+      <h2>Every attack already has an answer.</h2>
+      <p>Protector watches joins, messages, bots and the audit log around the clock. When something goes wrong, it acts within seconds and tells you exactly what it did.</p>
+    </div>
+    <div class="feat-controls">
+      <input class="feat-search" placeholder="Search modules..." id="feat-search" oninput="filterFeats()">
+      <button class="filter-btn active" data-f="all" onclick="setFilter('all')">All</button>
+      <button class="filter-btn" data-f="protection" onclick="setFilter('protection')">Protection</button>
+      <button class="filter-btn" data-f="moderation" onclick="setFilter('moderation')">Moderation</button>
+      <button class="filter-btn" data-f="management" onclick="setFilter('management')">Management</button>
+    </div>
+    <div class="feat-grid" id="feat-grid"></div>
+  </div>
+</section>
+
+<section id="dashboard">
+  <div class="wrap dash-demo">
+    <div>
+      <div class="sec-kicker">Dashboard</div>
+      <h2>Control your protections from your browser.</h2>
+      <p class="sub" style="max-width:460px;">Log in with Discord, pick a server and turn each module on or off in one click, even from your phone.</p>
+      <ul class="checklist" style="margin-top:20px;">
+        <li>The site never touches your server</li>
+        <li>Critical protections stay locked</li>
+        <li>
