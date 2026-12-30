@@ -20,12 +20,14 @@
     --red: #ff5c72;
     --radius: 14px;
   }
+  html { scroll-behavior: smooth; }
   body {
     background: var(--bg);
     color: var(--text);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
     line-height: 1.55;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
   }
   a { color: inherit; text-decoration: none; }
   .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
@@ -51,7 +53,9 @@
     font-size: 12px; padding: 5px 11px; border-radius: 99px;
     background: rgba(109,139,255,.14); color: var(--accent);
     border: 1px solid rgba(109,139,255,.3);
+    animation: pulse-pill 3s ease-in-out infinite;
   }
+  @keyframes pulse-pill { 50% { box-shadow: 0 0 0 4px rgba(109,139,255,.08); } }
   .btn {
     display: inline-flex; align-items: center; gap: 8px;
     padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 14px;
@@ -60,9 +64,8 @@
     transition: transform .15s ease, box-shadow .15s ease;
   }
   .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(109,139,255,.3); }
-  .btn-ghost {
-    background: transparent; border: 1px solid var(--border); color: var(--text);
-  }
+  .btn:active { transform: translateY(0); }
+  .btn-ghost { background: transparent; border: 1px solid var(--border); color: var(--text); }
   .btn-ghost:hover { border-color: var(--accent); box-shadow: none; }
 
   /* hero */
@@ -71,15 +74,18 @@
     content: ""; position: absolute; inset: -40% 20% auto;
     height: 520px; background: radial-gradient(circle, rgba(109,139,255,.22), transparent 70%);
     filter: blur(60px); pointer-events: none;
+    animation: drift 14s ease-in-out infinite alternate;
   }
-  .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
+  @keyframes drift { from { transform: translateX(-40px); } to { transform: translateX(40px); } }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; position: relative; }
   .eyebrow {
     display: inline-flex; align-items: center; gap: 8px;
     font-size: 12.5px; color: var(--accent); margin-bottom: 20px;
     border: 1px solid rgba(109,139,255,.28); border-radius: 99px; padding: 5px 12px;
     background: rgba(109,139,255,.08);
   }
-  .eyebrow .dot { width: 6px; height: 6px; border-radius: 99px; background: var(--green); }
+  .eyebrow .dot { width: 6px; height: 6px; border-radius: 99px; background: var(--green); animation: pulse 1.6s infinite; }
+  @keyframes pulse { 50% { opacity: .25; } }
   h1 { font-size: 52px; line-height: 1.06; letter-spacing: -1.4px; margin-bottom: 20px; }
   h1 span { background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .sub { color: var(--muted); font-size: 17px; max-width: 520px; margin-bottom: 28px; }
@@ -87,7 +93,7 @@
   .checklist li { list-style: none; display: flex; gap: 10px; color: var(--muted); font-size: 14.5px; }
   .checklist li::before { content: "✓"; color: var(--green); font-weight: 700; }
   .hero-stats { display: flex; gap: 28px; margin-top: 34px; }
-  .hero-stats strong { display: block; font-size: 22px; letter-spacing: -.4px; }
+  .hero-stats strong { display: block; font-size: 22px; letter-spacing: -.4px; font-variant-numeric: tabular-nums; }
   .hero-stats span { font-size: 12.5px; color: var(--muted); }
 
   /* mock panel */
@@ -98,13 +104,14 @@
   .panel-head { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); margin-bottom: 14px; }
   .panel-head .live { display: flex; align-items: center; gap: 6px; color: var(--green); }
   .panel-head .live i { width: 7px; height: 7px; border-radius: 99px; background: var(--green); animation: pulse 1.6s infinite; }
-  @keyframes pulse { 50% { opacity: .25; } }
-  .log-feed { display: grid; gap: 9px; }
+  .log-feed { display: grid; gap: 9px; max-height: 320px; overflow-y: auto; scrollbar-width: thin; }
   .log-row {
     display: grid; grid-template-columns: 1fr auto; gap: 8px;
     padding: 11px 13px; border-radius: 10px; background: var(--bg-2);
     border: 1px solid transparent; font-size: 13px;
+    animation: slide-in .35s ease both;
   }
+  @keyframes slide-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
   .log-row b { font-weight: 600; }
   .log-row small { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
   .tag { font-size: 10.5px; padding: 3px 8px; border-radius: 6px; height: fit-content; letter-spacing: .3px; }
@@ -124,13 +131,15 @@
   .divider { height: 1px; background: var(--border); }
 
   /* trust */
-  .trust-bar { display: flex; align-items: center; gap: 14px; margin-bottom: 32px; color: var(--muted); font-size: 13.5px; }
+  .trust-bar { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; color: var(--muted); font-size: 13.5px; }
   .trust-bar strong { color: var(--text); font-size: 15px; }
   .server-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
   .server {
     background: var(--card); border: 1px solid var(--border); border-radius: 12px;
     padding: 14px; display: flex; gap: 11px; align-items: center;
+    transition: border-color .2s, transform .2s;
   }
+  .server:hover { border-color: rgba(109,139,255,.45); transform: translateY(-2px); }
   .server .ico {
     width: 34px; height: 34px; border-radius: 9px; flex-shrink: 0;
     background: linear-gradient(135deg, rgba(109,139,255,.35), rgba(139,109,255,.35));
@@ -140,12 +149,26 @@
   .server small { color: var(--muted); font-size: 11.5px; }
 
   /* features */
+  .feat-controls { display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+  .feat-search {
+    flex: 1; min-width: 200px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 10px 14px; color: var(--text); font-size: 14px;
+  }
+  .feat-search:focus { outline: none; border-color: var(--accent); }
+  .filter-btn {
+    background: var(--card); border: 1px solid var(--border); color: var(--muted);
+    padding: 10px 16px; border-radius: 10px; cursor: pointer; font-size: 13px; font-weight: 600;
+    transition: all .15s;
+  }
+  .filter-btn.active { background: rgba(109,139,255,.15); border-color: var(--accent); color: var(--accent); }
   .feat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .feat {
     background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
-    padding: 22px; transition: border-color .2s ease, transform .2s ease;
+    padding: 22px; transition: border-color .2s ease, transform .2s ease, opacity .2s;
   }
   .feat:hover { border-color: rgba(109,139,255,.45); transform: translateY(-2px); }
+  .feat.hidden { display: none; }
   .feat h3 { font-size: 16px; margin-bottom: 8px; }
   .feat p { color: var(--muted); font-size: 13.5px; }
   .feat .icon {
@@ -153,6 +176,11 @@
     background: rgba(109,139,255,.13); border: 1px solid rgba(109,139,255,.28);
     display: grid; place-items: center; font-size: 17px;
   }
+  .feat .badge {
+    display: inline-block; font-size: 10px; padding: 2px 7px; border-radius: 4px;
+    background: rgba(61,220,151,.14); color: var(--green); margin-left: 6px; vertical-align: middle;
+  }
+  .feat .badge.locked { background: rgba(255,181,71,.14); color: var(--amber); }
 
   /* dashboard demo */
   .dash-demo { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; align-items: center; }
@@ -164,26 +192,40 @@
   .toggle-row { display: flex; justify-content: space-between; align-items: center; padding: 11px 0; border-bottom: 1px solid var(--border); font-size: 13.5px; }
   .toggle-row:last-child { border-bottom: 0; }
   .toggle-row small { display: block; color: var(--muted); font-size: 11.5px; font-weight: 400; }
-  .switch { width: 40px; height: 22px; border-radius: 99px; background: var(--green); position: relative; cursor: pointer; transition: background .2s; }
-  .switch::after { content: ""; position: absolute; top: 3px; right: 3px; width: 16px; height: 16px; border-radius: 99px; background: #fff; transition: transform .2s; }
+  .switch { width: 40px; height: 22px; border-radius: 99px; background: var(--green); position: relative; cursor: pointer; transition: background .2s; flex-shrink: 0; margin-left: 12px; }
+  .switch::after { content: ""; position: absolute; top: 3px; right: 3px; width: 16px; height: 16px; border-radius: 99px; background: #fff; transition: transform .2s, right .2s; }
   .switch.off { background: #2a3150; }
-  .switch.off::after { transform: translateX(-18px); }
+  .switch.off::after { right: calc(100% - 19px); }
   .switch.locked { background: var(--amber); cursor: not-allowed; }
   .switch.locked::after { right: 3px; }
   .switch.locked::before { content: "🔒"; position: absolute; left: 6px; top: 2px; font-size: 11px; }
+  .switch.loading { opacity: .6; pointer-events: none; }
 
   /* numbers */
   .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .stat-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
-  .stat-card .num { font-size: 30px; font-weight: 700; letter-spacing: -1px; }
+  .stat-card .num { font-size: 30px; font-weight: 700; letter-spacing: -1px; font-variant-numeric: tabular-nums; }
   .stat-card .lbl { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
   .stat-card .subrow { margin-top: 12px; font-size: 12px; color: var(--muted); }
   .bar { height: 7px; border-radius: 99px; background: var(--bg-2); margin-top: 14px; overflow: hidden; }
-  .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+  .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: width .6s ease; }
+
+  /* simulation sandbox */
+  .sim-box { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-top: 32px; }
+  .sim-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 12px; }
+  .sim-head h3 { font-size: 18px; }
+  .sim-log { background: var(--bg-2); border: 1px solid var(--border); border-radius: 10px; padding: 14px; font-family: ui-monospace, "Cascadia Code", monospace; font-size: 12.5px; max-height: 240px; overflow-y: auto; line-height: 1.7; }
+  .sim-log div { animation: slide-in .25s ease both; }
+  .sim-log .t { color: var(--muted); }
+  .sim-log .ok { color: var(--green); }
+  .sim-log .warn { color: var(--amber); }
+  .sim-log .bad { color: var(--red); }
+  .sim-log .info { color: var(--accent); }
 
   /* steps */
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .step { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; position: relative; }
+  .step { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; position: relative; transition: transform .2s, border-color .2s; }
+  .step:hover { transform: translateY(-3px); border-color: rgba(109,139,255,.45); }
   .step .n { font-size: 13px; color: var(--accent); font-weight: 700; margin-bottom: 12px; }
   .step h3 { font-size: 17px; margin-bottom: 8px; }
   .step p { color: var(--muted); font-size: 13.5px; }
@@ -191,9 +233,10 @@
 
   /* faq */
   .faq { display: grid; gap: 12px; max-width: 820px; }
-  details { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+  details { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; transition: border-color .2s; }
+  details[open] { border-color: rgba(109,139,255,.35); }
   details summary { cursor: pointer; font-weight: 600; font-size: 14.5px; list-style: none; display: flex; justify-content: space-between; align-items: center; }
-  details summary::after { content: "+"; color: var(--accent); font-size: 18px; }
+  details summary::after { content: "+"; color: var(--accent); font-size: 18px; transition: transform .2s; }
   details[open] summary::after { content: "–"; }
   details p { color: var(--muted); font-size: 13.5px; margin-top: 12px; }
 
@@ -229,13 +272,14 @@
     <div class="brand"><span class="brand-mark">🛡</span> Protector</div>
     <div class="nav-links">
       <a href="#features">Features</a>
+      <a href="#dashboard">Dashboard</a>
       <a href="#stats">Statistics</a>
       <a href="#setup">Setup</a>
       <a href="#faq">FAQ</a>
     </div>
     <div class="nav-right">
       <span class="pill">New · dashboard live</span>
-      <button class="btn">Add to Discord</button>
+      <button class="btn" onclick="inviteBot()">Add to Discord</button>
     </div>
   </div>
 </nav>
@@ -251,9 +295,9 @@
         <li>English, French, Spanish, German</li>
         <li>One-click setup</li>
       </ul>
-      <div style="display:flex; gap:12px;">
-        <button class="btn">Add Protector</button>
-        <button class="btn btn-ghost">View dashboard</button>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <button class="btn" onclick="inviteBot()">Add Protector</button>
+        <a href="#dashboard" class="btn btn-ghost">View dashboard</a>
       </div>
       <div class="hero-stats">
         <div><strong id="srv-count">11 809</strong><span>servers protected</span></div>
@@ -266,14 +310,7 @@
         <span>#logs-protector</span>
         <span class="live"><i></i> Live</span>
       </div>
-      <div class="log-feed" id="log-feed">
-        <div class="log-row"><div><b>Server protected</b><small>Raid blocked — 48 accounts created yesterday stopped at the door</small></div><span class="tag ok">OK</span></div>
-        <div class="log-row"><div><b>Bot quarantined</b><small>NukeBot is waiting for the owner's approval</small></div><span class="tag warn">WAIT</span></div>
-        <div class="log-row"><div><b>Scam link removed</b><small>Fake Nitro posted in #general</small></div><span class="tag ok">OK</span></div>
-        <div class="log-row"><div><b>Channels restored</b><small>12 channels and their permissions rebuilt</small></div><span class="tag ok">OK</span></div>
-        <div class="log-row"><div><b>Impersonation detected</b><small>An account copied a moderator's name</small></div><span class="tag bad">BLOCK</span></div>
-        <div class="log-row"><div><b>Webhook deleted</b><small>It was posting spam in #announcements</small></div><span class="tag ok">OK</span></div>
-      </div>
+      <div class="log-feed" id="log-feed"></div>
       <div class="panel-foot">
         <div class="status-chip on">Anti-raid · Active</div>
         <div class="status-chip on">Anti-nuke · Active</div>
@@ -306,20 +343,14 @@
       <h2>Every attack already has an answer.</h2>
       <p>Protector watches joins, messages, bots and the audit log around the clock. When something goes wrong, it acts within seconds and tells you exactly what it did.</p>
     </div>
-    <div class="feat-grid">
-      <div class="feat"><div class="icon">🚫</div><h3>Anti-raid</h3><p>A wave of joins? The server locks down and brand-new accounts stay outside.</p></div>
-      <div class="feat"><div class="icon">💥</div><h3>Anti-nuke and restore</h3><p>Channels or roles deleted in a row: the attacker loses their powers, then channels, permissions and recent messages are rebuilt as they were.</p></div>
-      <div class="feat"><div class="icon">🤖</div><h3>Bot quarantine</h3><p>Every new bot joins with no permissions until the owner approves it.</p></div>
-      <div class="feat"><div class="icon">✅</div><h3>Member verification</h3><p>Button or image captcha: new members see nothing of the server until they are verified.</p></div>
-      <div class="feat"><div class="icon">🌊</div><h3>Anti-spam and coordinated raids</h3><p>Flooding, mass mentions, giant messages and the same text posted by several accounts.</p></div>
-      <div class="feat"><div class="icon">🎣</div><h3>Anti-phishing</h3><p>Fake Nitro, account stealers and lookalike domains are removed before the first click.</p></div>
-      <div class="feat"><div class="icon">🔒</div><h3>Protected modules</h3><p>Critical protections can only be turned off by the owner or the security role that only they can give.</p></div>
-      <div class="feat"><div class="icon">🔞</div><h3>NSFW filter</h3><p>Explicit text and images blocked, with on-device image analysis.</p></div>
-      <div class="feat"><div class="icon">🛡</div><h3>Staff guard</h3><p>A sensitive role given to a risky account is taken back.</p></div>
-      <div class="feat"><div class="icon">👤</div><h3>Anti-impersonation</h3><p>Copies of staff names or avatars are spotted.</p></div>
-      <div class="feat"><div class="icon">📜</div><h3>Event log</h3><p>13 categories, with the author of every change.</p></div>
-      <div class="feat"><div class="icon">💾</div><h3>Backups</h3><p>Roles, channels, permissions and messages, restorable on demand.</p></div>
+    <div class="feat-controls">
+      <input class="feat-search" placeholder="Search modules..." id="feat-search" oninput="filterFeats()">
+      <button class="filter-btn active" data-f="all" onclick="setFilter('all')">All</button>
+      <button class="filter-btn" data-f="protection" onclick="setFilter('protection')">Protection</button>
+      <button class="filter-btn" data-f="moderation" onclick="setFilter('moderation')">Moderation</button>
+      <button class="filter-btn" data-f="management" onclick="setFilter('management')">Management</button>
     </div>
+    <div class="feat-grid" id="feat-grid"></div>
   </div>
 </section>
 
@@ -334,13 +365,19 @@
         <li>Critical protections stay locked</li>
         <li>Everything is logged</li>
       </ul>
+      <div style="display:flex; gap:8px; margin-top:20px; flex-wrap:wrap;">
+        <button class="btn btn-ghost" onclick="simulateAttack('raid')">💥 Simulate raid</button>
+        <button class="btn btn-ghost" onclick="simulateAttack('nuke')">🚨 Simulate nuke</button>
+      </div>
     </div>
     <div class="dash-card">
       <h4>Radiant Squad <span>1 284 members · connected</span></h4>
-      <div class="toggle-row"><div>Anti-raid<small>Locks the server during a wave of joins</small></div><div class="switch locked" data-locked="true"></div></div>
-      <div class="toggle-row"><div>Anti-nuke<small>Neutralizes the attacker and restores the structure</small></div><div class="switch locked" data-locked="true"></div></div>
+      <div class="toggle-row"><div>Anti-raid<small>Locks the server during a wave of joins</small></div><div class="switch locked" data-locked="true" title="Locked — owner only"></div></div>
+      <div class="toggle-row"><div>Anti-nuke<small>Neutralizes the attacker and restores the structure</small></div><div class="switch locked" data-locked="true" title="Locked — owner only"></div></div>
+      <div class="toggle-row"><div>Anti-spam<small>Blocks flooding, mass mentions, giant messages</small></div><div class="switch locked" data-locked="true" title="Locked — owner only"></div></div>
       <div class="toggle-row"><div>NSFW filter<small>Blocks explicit text and images</small></div><div class="switch" data-toggle></div></div>
       <div class="toggle-row"><div>Event log<small>Records every change to the server</small></div><div class="switch" data-toggle></div></div>
+      <div class="toggle-row"><div>Outgoing webhook<small>Premium — sends incidents to your server</small></div><div class="switch off" data-toggle></div></div>
       <div style="margin-top:14px; font-size:11.5px; color:var(--muted);">Every request is checked again by Protector on Discord</div>
     </div>
   </div>
@@ -370,6 +407,24 @@
         <div class="lbl">Attacks blocked</div>
         <div class="subrow">168 raids · 453 nukes · busiest day: 2226</div>
         <div class="bar"><i style="width:78%"></i></div>
+      </div>
+    </div>
+
+    <div class="sim-box">
+      <div class="sim-head">
+        <div>
+          <h3>Attack simulation sandbox</h3>
+          <div style="font-size:12.5px; color:var(--muted); margin-top:4px;">See Protector respond in real time — nothing touches a real server.</div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-ghost" onclick="simulateAttack('raid')">Raid wave</button>
+          <button class="btn btn-ghost" onclick="simulateAttack('nuke')">Nuke attempt</button>
+          <button class="btn btn-ghost" onclick="simulateAttack('scam')">Scam link</button>
+          <button class="btn btn-ghost" onclick="simulateAttack('impersonation')">Impersonation</button>
+        </div>
+      </div>
+      <div class="sim-log" id="sim-log">
+        <div><span class="t">[00:00:00]</span> <span class="info">sandbox ready — pick an attack above</span></div>
       </div>
     </div>
   </div>
@@ -411,7 +466,7 @@
     <div class="cta-box">
       <h2>Don't let the next raid decide for you.</h2>
       <p>Add Protector, run /autoconfig, and your server is protected before your break is over.</p>
-      <button class="btn">Add Protector</button>
+      <button class="btn" onclick="inviteBot()">Add Protector</button>
     </div>
   </div>
 </section>
@@ -424,55 +479,7 @@
 </footer>
 
 <script>
-  // Server list
-  const servers = [
-    ["YGG Young Go Gettas","90 151"],["Cubex Interactive","26 308"],["Missition Server","14 687"],
-    ["Asylum | Games & Giveaways","12 686"],["Modern Wars","12 532"],["Phantom Softworks ☃️","11 973"],
-    ["Nightingale Roleplay V1","11 783"],["Viso Community Hub","9 945"],["Vault","9 721"],
-    ["𝓞𝓷𝓵𝔂𝓑𝓸𝓽𝓼","9 714"],["qShadow Community [GOTH]","9 434"],["LARP","8 942"],
-    ["Toolbox Hub","8 738"],["C.D NOVA","8 456"],["halfbrain","8 454"],["Costa Dorada®","7 508"],
-    ["Cyto's Domain","6 844"],["bloxxia.de","6 566"],["DANS ADBS","6 258"],["Arkoholics United","5 546"],
-    ["DinoStudioz","5 467"],["GTA VI COMMUNITY","5 346"],["5minit","5 301"],["AKAMA🔮","5 225"]
-  ];
-  const grid = document.getElementById("server-grid");
-  servers.forEach(([name, count]) => {
-    const initials = name.replace(/[^\w]/g, "").slice(0, 2).toUpperCase();
-    const el = document.createElement("div");
-    el.className = "server";
-    el.innerHTML = `<div class="ico">${initials}</div><div><b>${name}</b><small>${count} members</small></div>`;
-    grid.appendChild(el);
-  });
-
-  // Toggle switches
-  document.querySelectorAll(".switch[data-toggle]").forEach(sw => {
-    sw.addEventListener("click", () => sw.classList.toggle("off"));
-  });
-
-  // Live counter drift
-  let srvCount = 11809, memCount = 1129415;
-  setInterval(() => {
-    srvCount += Math.random() < .5 ? 1 : 0;
-    memCount += Math.floor(Math.random() * 40);
-    document.getElementById("srv-count").textContent = srvCount.toLocaleString("fr-FR").replace(/\u202f/g, " ");
-    document.getElementById("mem-count").textContent = memCount.toLocaleString("fr-FR").replace(/\u202f/g, " ");
-    document.getElementById("trust-count").textContent =
-      document.getElementById("srv-count").textContent + " servers protected right now";
-  }, 4000);
-
-  // Stats drift
-  setInterval(() => {
-    const a = document.getElementById("stat-attacks");
-    const cur = parseInt(a.textContent.replace(/\s/g, ""), 10);
-    const next = cur + Math.floor(Math.random() * 15);
-    a.textContent = next.toLocaleString("fr-FR").replace(/\u202f/g, " ");
-  }, 3000);
-
-  // Backup chip refresh
-  let minutes = 4;
-  setInterval(() => {
-    minutes = (minutes % 10) + 1;
-    document.getElementById("backup-chip").textContent = `Backup · ${minutes} min ago`;
-  }, 60000);
-</script>
-</body>
-</html>
+// ---------- data ----------
+const servers = [
+  ["YGG Young Go Gettas","90 151"],["Cubex Interactive","26 308"],["Missition Server","14 687"],
+  ["Asylum | Games & Giveaways","12 686"],["Modern Wars","12 532"],["Phantom
