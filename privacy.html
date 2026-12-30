@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Terms of Service · Protector Bot</title>
-<meta property="og:title" content="Terms of Service · Protector Bot" />
-<meta property="og:description" content="Terms governing the use of Protector Bot." />
+<title>Privacy Policy · Protector Bot</title>
+<meta property="og:title" content="Privacy Policy · Protector Bot" />
+<meta property="og:description" content="How Protector Bot collects, uses, and stores data." />
 <meta name="theme-color" content="#ff2e43" />
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -40,6 +40,10 @@
   ul { padding-left: 22px; }
   li { margin-bottom: 6px; }
   strong { color: var(--text); }
+  code {
+    background: var(--card); border: 1px solid var(--border); border-radius: 5px;
+    padding: 2px 6px; font-size: 13px; color: var(--accent);
+  }
   a.inline { color: var(--accent); }
   .callout {
     background: var(--card); border: 1px solid var(--border);
@@ -47,6 +51,14 @@
     border-radius: 10px; padding: 16px 20px; margin: 20px 0;
   }
   .callout p { margin: 0; }
+  table {
+    width: 100%; border-collapse: collapse; margin: 16px 0;
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px; overflow: hidden;
+  }
+  th, td { padding: 12px 14px; text-align: left; font-size: 14px; border-bottom: 1px solid var(--border); }
+  th { color: var(--text); font-weight: 600; background: var(--bg-2); }
+  td { color: var(--muted); }
+  tr:last-child td { border-bottom: 0; }
   footer { border-top: 1px solid var(--border); padding: 28px 24px; color: var(--muted); font-size: 13px; text-align: center; }
   footer a { color: var(--accent); text-decoration: none; }
 </style>
@@ -58,69 +70,93 @@
 </nav>
 
 <div class="wrap">
-  <h1>Terms of Service</h1>
+  <h1>Privacy Policy</h1>
   <div class="updated">Last updated: December 30, 2026</div>
 
   <div class="callout">
-    <p><strong>Short version:</strong> Protector Bot is provided as-is for Discord server owners. Don't use it to harm people, don't use it to attack other servers, and understand that you're responsible for what you enable on your own server.</p>
+    <p><strong>Short version:</strong> Protector keeps only what it needs to protect your server — settings, moderation records, and server structure snapshots. No message content is stored. Nothing is sold. You can request deletion at any time.</p>
   </div>
 
-  <h2>1. Acceptance</h2>
-  <p>By adding Protector Bot ("the Bot", "Protector") to a Discord server, or by using the website at this domain, you agree to these Terms of Service ("Terms"). If you do not agree, do not use the Bot or the website.</p>
+  <h2>1. What Protector is</h2>
+  <p>Protector is a Discord bot that provides server protection features. This Privacy Policy explains what data the Bot and the website collect, how they are used, and what rights you have over that data.</p>
 
-  <h2>2. What Protector does</h2>
-  <p>Protector is a Discord security bot that provides raid prevention, anti-nuke protection, bot quarantine, member verification, spam filtering, and server backups. The Bot acts only within the permissions that a Discord server's owner has granted it, and only on servers where it has been explicitly invited.</p>
+  <h2>2. Data we collect</h2>
+  <table>
+    <thead>
+      <tr><th>Data</th><th>Why</th><th>Stored how long</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Server ID, name, member count</td><td>Identify the server, display protection status</td><td>Until Bot is removed</td></tr>
+      <tr><td>Server configuration (toggles, log channel, prefix)</td><td>Apply your protection settings</td><td>Until Bot is removed</td></tr>
+      <tr><td>Role IDs, channel IDs, permission values</td><td>Detect unauthorized changes, restore structure after attack</td><td>Rolling — overwritten by fresh snapshots</td></tr>
+      <tr><td>Moderation events (user ID, action, timestamp, reason)</td><td>Provide audit log, prevent repeat offenders</td><td>30 days, then deleted</td></tr>
+      <tr><td>Message timestamps (per-user, per-channel rate counters)</td><td>Spam detection</td><td>In-memory only, cleared after 5 seconds</td></tr>
+      <tr><td>Pending bot approvals (bot ID, previous roles)</td><td>Quarantine workflow</td><td>Until approved or denied</td></tr>
+      <tr><td>Account IDs of server owners and admins</td><td>Permission checks, alert routing</td><td>Until Bot is removed</td></tr>
+    </tbody>
+  </table>
 
-  <h2>3. Permitted use</h2>
-  <p>You may use Protector for:</p>
+  <h2>3. What we do <strong>not</strong> collect</h2>
   <ul>
-    <li>Protecting your own Discord server or a server you administrate with the owner's consent.</li>
-    <li>Moderation, server structure management, and member safety.</li>
-    <li>Diagnostic and backup purposes on servers you control.</li>
+    <li><strong>Message content</strong> — except for the running spam rate counter described above. Protector does not read, log, or store the text of your messages.</li>
+    <li><strong>Voice or video</strong> — Protector does not access voice channels, screen shares, or call data.</li>
+    <li><strong>Direct messages</strong> — Protector does not read or store DMs.</li>
+    <li><strong>Email addresses, phone numbers, real names</strong> — none of this exists in Discord's API for the Bot.</li>
+    <li><strong>IP addresses</strong> — the Bot does not log requester IPs.</li>
   </ul>
 
-  <h2>4. Prohibited use</h2>
-  <p>You may <strong>not</strong> use Protector to:</p>
+  <h2>4. How data is used</h2>
+  <p>Data collected is used only to:</p>
   <ul>
-    <li>Attack, raid, spam, deface, or mass-destroy any Discord server you do not own and have explicit permission to operate on.</li>
-    <li>Violate <a class="inline" href="https://discord.com/terms" target="_blank">Discord's Terms of Service</a> or <a class="inline" href="https://discord.com/guidelines" target="_blank">Community Guidelines</a>.</li>
-    <li>Harass, threaten, or target individuals, including through webhook spam, mass mentions, or impersonation.</li>
-    <li>Bypass Discord's rate limits, anti-spam systems, or safety features.</li>
-    <li>Distribute malware, execute unauthorized scripts, or perform denial-of-service activity of any kind.</li>
-    <li>Automate punitive actions (mass-ban, mass-delete, rename-server, etc.) against servers outside your ownership.</li>
+    <li>Run protection modules you have enabled (anti-raid, anti-nuke, anti-spam, bot quarantine, verification).</li>
+    <li>Restore server structure after a detected attack.</li>
+    <li>Write entries to the log channel you configured.</li>
+    <li>Respond to your commands.</li>
+    <li>Send you alerts (such as join alerts) when configured.</li>
   </ul>
-  <p>We reserve the right to revoke access to the Bot, ban associated Discord accounts, or report activity to Discord without notice, if we observe prohibited use.</p>
+  <p><strong>We do not sell, rent, or share your data with third parties.</strong> No advertising, no analytics, no tracking pixels.</p>
 
-  <h2>5. Your responsibilities</h2>
-  <p>You are responsible for:</p>
+  <h2>5. Website data</h2>
+  <p>The Protector website (this domain) is a static site. It does not set cookies, does not embed third-party trackers, and does not log individual visitors. Standard server access logs (IP, user agent, timestamp) are kept by the hosting provider for abuse prevention only and are not accessible to us beyond raw operational logs.</p>
+
+  <h2>6. Where data is stored</h2>
+  <p>Protector's data is stored on the machine running the Bot. If the Bot is hosted on a cloud server, that server is operated by the Bot's maintainers and secured with standard practices (encrypted connections, OS-level access control). Backups of configuration may be retained for disaster recovery.</p>
+
+  <h2>7. Data retention and deletion</h2>
+  <p>All data associated with a server is deleted when:</p>
   <ul>
-    <li>The configuration you apply to your server (via <code>,config</code> or any command).</li>
-    <li>Every action the Bot takes under your server's permissions.</li>
-    <li>Verifying that the Bot's role is positioned correctly (above roles it needs to manage) before enabling protection features.</li>
-    <li>Complying with any local laws that apply to you.</li>
+    <li>The Bot is removed from that server (configuration is cleared within 24 hours).</li>
+    <li>You request deletion by contacting us on the support server.</li>
+    <li>The Bot ceases operation.</li>
   </ul>
+  <p>You may also request a copy of your server's stored data at any time.</p>
 
-  <h2>6. Backups and restoration</h2>
-  <p>Protector stores periodic snapshots of server structure (channel names, role names, permissions) so it can rebuild a server after an attack. <strong>Backups are not guaranteed to be complete</strong>, and restoration may not perfectly reproduce message history, member lists, or webhook URLs. Do not rely on Protector as your only backup solution.</p>
+  <h2>8. Your rights</h2>
+  <p>Depending on where you live, you may have rights to:</p>
+  <ul>
+    <li>Access the personal data we hold about you.</li>
+    <li>Correct inaccurate data.</li>
+    <li>Request deletion of your data.</li>
+    <li>Object to processing or request restriction.</li>
+    <li>Lodge a complaint with your local data-protection authority.</li>
+  </ul>
+  <p>To exercise any of these, contact us on the <a class="inline" href="https://discord.gg/Qcgn9yNRH6" target="_blank">support server</a>.</p>
 
-  <h2>7. Availability</h2>
-  <p>Protector is provided on a best-effort basis. The Bot may be offline, rate-limited, or unable to act for reasons outside our control (Discord API outages, hosting downtime, permission changes). We make no uptime guarantee.</p>
+  <h2>9. Security</h2>
+  <p>Protector uses standard practices to protect stored data: encrypted transport (HTTPS/TLS), access controls on server hosts, and minimal data collection. No system is perfectly secure; if we become aware of a breach affecting user data, we will notify affected server owners and Discord as required by law.</p>
 
-  <h2>8. Limitation of liability</h2>
-  <p>Protector is provided <strong>"as is"</strong>, without warranty of any kind. To the maximum extent permitted by law, the operators of Protector are not liable for any indirect, incidental, or consequential damages, including lost server data, banned accounts, lost members, or Discord-side sanctions arising from use of the Bot.</p>
+  <h2>10. Children's privacy</h2>
+  <p>Protector is not directed at children under 13. If you believe a child has used the Bot in a way that exposes their data, contact us and we will delete it.</p>
 
-  <h2>9. Termination</h2>
-  <p>You may stop using Protector at any time by removing the Bot from your server. We may terminate your access at any time, for any reason, including violation of these Terms.</p>
+  <h2>11. Changes to this policy</h2>
+  <p>We may update this Privacy Policy from time to time. Material changes will be announced in the support server. Continued use of the Bot after changes means you accept the new policy.</p>
 
-  <h2>10. Changes to these Terms</h2>
-  <p>We may update these Terms from time to time. Continued use of the Bot after changes means you accept the new Terms.</p>
-
-  <h2>11. Contact</h2>
-  <p>For questions about these Terms, open an issue on our <a class="inline" href="https://discord.gg/Qcgn9yNRH6" target="_blank">support server</a>.</p>
+  <h2>12. Contact</h2>
+  <p>Questions, requests, or reports: <a class="inline" href="https://discord.gg/Qcgn9yNRH6" target="_blank">join the support server</a>.</p>
 </div>
 
 <footer>
-  Protector · Discord security bot · <a href="privacy.html">Privacy Policy</a>
+  Protector · Discord security bot · <a href="terms.html">Terms of Service</a>
 </footer>
 </body>
 </html>
