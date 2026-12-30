@@ -1,0 +1,1193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Protector · Discord security bot</title>
+  <meta name="description" content="Protector stops raids, neutralizes nukes, quarantines every new bot and restores your server on its own. Free, multilingual, ready in a minute.">
+    <link rel="canonical" href="https://protector-bot.com/?lang=en">
+  <link rel="alternate" hreflang="en" href="https://protector-bot.com/?lang=en">
+  <link rel="alternate" hreflang="fr" href="https://protector-bot.com/?lang=fr">
+  <link rel="alternate" hreflang="es" href="https://protector-bot.com/?lang=es">
+  <link rel="alternate" hreflang="de" href="https://protector-bot.com/?lang=de">
+  <link rel="alternate" hreflang="x-default" href="https://protector-bot.com/">
+    <meta name="theme-color" content="#07080c">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Protector">
+  <meta property="og:title" content="Protector · Discord security bot">
+  <meta property="og:description" content="Protector stops raids, neutralizes nukes, quarantines every new bot and restores your server on its own. Free, multilingual, ready in a minute.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://protector-bot.com/?lang=en">  <meta property="og:image" content="https://protector-bot.com/assets/logo.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/favicon.ico?v=2.103.5" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=2.103.5">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=2.103.5">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2.103.5">
+  <link rel="preload" href="/assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css?v=2.103.5">
+  <script src="/assets/boot.js?v=2.103.5"></script>
+  <script src="/assets/app.js?v=2.103.5" defer></script>
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-backdrop" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Home">
+        <img src="/assets/logo.png?v=2.103.5" alt="" width="32" height="32">
+        <span>Protector</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+                  <a class="nav-link" href="/guide">Setup guide</a>
+                  <a class="nav-link" href="/docs">Documentation</a>
+                  <a class="nav-link" href="/changelog">Changelog</a>
+                  <a class="nav-link" href="/security">Security tips</a>
+                  <a class="nav-link" href="/premium">Premium</a>
+                  <a class="nav-link" href="/docs/api">API</a>
+                <a class="nav-link" href="https://discord.gg/GqMamT2fHm" rel="noopener" target="_blank">Support<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></svg></a>
+      </nav>
+
+      <div class="header-actions">
+        <details class="menu lang-menu" data-menu>
+  <summary class="menu-trigger" aria-label="Language : English">
+    <span class="flag" aria-hidden="true"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><clipPath id="uk-s1"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="uk-t1"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#uk-s1)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk-t1)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg></span>    <span class="lang-code">EN</span>
+    <svg class="icon chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>  </summary>
+  <div class="menu-panel" role="menu" aria-label="Language">
+    <p class="menu-label">Language</p>
+          <a class="menu-item" role="menuitemradio" aria-checked="true"
+         href="/lang/en?back=%2F" hreflang="en">
+        <span class="flag flag-lg" aria-hidden="true"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><clipPath id="uk-s2"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="uk-t2"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#uk-s2)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk-t2)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg></span>        <span class="menu-item-text">
+          <strong lang="en">English</strong>
+                  </span>
+        <svg class="icon check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>      </a>
+          <a class="menu-item" role="menuitemradio" aria-checked="false"
+         href="/lang/fr?back=%2F" hreflang="fr">
+        <span class="flag flag-lg" aria-hidden="true"><svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="3" height="2" fill="#ED2939"/><rect width="2" height="2" fill="#fff"/><rect width="1" height="2" fill="#002395"/></svg></span>        <span class="menu-item-text">
+          <strong lang="fr">Français</strong>
+          <small>French</small>        </span>
+        <svg class="icon check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>      </a>
+          <a class="menu-item" role="menuitemradio" aria-checked="false"
+         href="/lang/es?back=%2F" hreflang="es">
+        <span class="flag flag-lg" aria-hidden="true"><svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></svg></span>        <span class="menu-item-text">
+          <strong lang="es">Español</strong>
+          <small>Spanish</small>        </span>
+        <svg class="icon check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>      </a>
+          <a class="menu-item" role="menuitemradio" aria-checked="false"
+         href="/lang/de?back=%2F" hreflang="de">
+        <span class="flag flag-lg" aria-hidden="true"><svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="3" height="2" fill="#FFCE00"/><rect width="3" height="1.334" fill="#DD0000"/><rect width="3" height=".667" fill="#000"/></svg></span>        <span class="menu-item-text">
+          <strong lang="de">Deutsch</strong>
+          <small>German</small>        </span>
+        <svg class="icon check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>      </a>
+      </div>
+</details>
+                  <a class="btn btn-secondary btn-sm" href="/login" aria-label="Log in"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 17 5-5-5-5" /> <path d="M15 12H3" /> <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" /></svg><span class="login-label" aria-hidden="true">Log in</span></a>
+                <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu" data-nav-toggle>
+          <svg class="icon icon-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></svg><svg class="icon icon-close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg>        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Main navigation" hidden data-mobile-nav>
+    <a href="/">Home<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></a>
+          <a href="/guide">Setup guide<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></a>
+          <a href="/docs">Documentation<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></a>
+          <a href="/changelog">Changelog<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></a>
+          <a href="/security">Security tips<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></a>
+          <a href="/premium">Premium<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></a>
+          <a href="/docs/api">API<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></a>
+            <a href="https://discord.gg/protector" rel="noopener" target="_blank">Support<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></svg></a>
+    <a class="btn btn-primary btn-lg btn-block" href="https://discord.com/oauth2/authorize?client_id=1518768862538108979" rel="noopener"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg>Add to Discord</a>
+  </nav>
+
+        <main id="main">
+                <section class="home-hero">
+  <div class="home-night is-xmas" aria-hidden="true">
+  <span class="hn-stars"></span>
+  <span class="hn-snow hn-snow-far"></span>  <div class="hn-box">
+  <svg class="hn-land" viewBox="0 -260 1600 960" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <defs>
+      <radialGradient id="hn-halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd9e2" stop-opacity=".5"/><stop offset="1" stop-color="#ffd9e2" stop-opacity="0"/></radialGradient>
+      <linearGradient id="hn-moon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6f8"/><stop offset="1" stop-color="#f6cdd8"/></linearGradient>
+            <linearGradient id="hn-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6a92"/><stop offset=".45" stop-color="#34395e"/><stop offset="1" stop-color="#1b1d33"/></linearGradient>
+      <linearGradient id="hn-plateau" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3cbe6"/><stop offset="1" stop-color="#8e98bd"/></linearGradient>
+      <linearGradient id="hn-snowcap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c8d2ec"/></linearGradient>
+            <linearGradient id="hn-refl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9e2" stop-opacity=".45"/><stop offset="1" stop-color="#ffd9e2" stop-opacity="0"/></linearGradient>
+      <linearGradient id="hn-face" gradientUnits="userSpaceOnUse" x1="0" y1="380" x2="0" y2="900"><stop offset="0" stop-color="#434866"/><stop offset=".6" stop-color="#2a2d44"/><stop offset="1" stop-color="#191a2a"/></linearGradient>
+      <linearGradient id="hn-lit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a5f80"/><stop offset="1" stop-color="#3a3e5a"/></linearGradient>
+      <linearGradient id="hn-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22243a"/><stop offset="1" stop-color="#121320"/></linearGradient>
+      <clipPath id="hn-above"><rect x="0" y="-260" width="1600" height="672"/></clipPath>
+      <clipPath id="hn-below"><rect x="-3000" y="412" width="6000" height="300"/></clipPath>
+    </defs>
+    <circle class="hn-glow" cx="800" cy="400" r="260" fill="url(#hn-halo)"/>
+    <g clip-path="url(#hn-above)">
+      <g class="hn-moon" transform="translate(690 300) scale(1.75)"><path fill="url(#hn-moon)" d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.790,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.410,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/></g>
+    </g>
+    <rect x="-3000" y="412" width="6000" height="300" fill="url(#hn-sea)"/><rect x="-3000" y="711" width="6000" height="2000" fill="#16142a"/>
+    <filter id="hn-blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5 3"/></filter>
+    <g clip-path="url(#hn-below)" opacity=".5" filter="url(#hn-blur)">
+      <g transform="translate(690 524) scale(1.75 -1.75)"><path fill="url(#hn-refl)" d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.790,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.410,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/></g>
+    </g>
+        <g class="hn-ice" fill="none" stroke="#e4ecff" stroke-linecap="round">
+      <ellipse cx="380" cy="470" rx="300" ry="5" fill="#fff" stroke="none" opacity=".07"/>
+      <ellipse cx="200" cy="560" rx="420" ry="7" fill="#fff" stroke="none" opacity=".05"/>
+      <ellipse cx="620" cy="640" rx="380" ry="6" fill="#fff" stroke="none" opacity=".05"/>
+      <path d="M140 452 l60 18 l40 -6 l70 22 M200 470 l-20 26 M310 486 l30 30 l-12 34" stroke-width="2" opacity=".14"/>
+      <path d="M520 600 l80 -14 l50 20 l90 -6 M600 586 l14 -30 M650 606 l-10 40" stroke-width="2" opacity=".14"/>
+      <path d="M-200 520 l90 12 l60 -10 l80 26 M-50 522 l10 34" stroke-width="2" opacity=".12"/>
+      <path d="M840 520 l40 14 l60 -4" stroke-width="1.6" opacity=".16"/>
+    </g>
+    <path d="M-3000 416 V408 Q-2000 402 -1000 407 Q-400 400 0 408 L1000 410 V416 Z" fill="#c4cde6" opacity=".55"/>
+    <g class="hn-pines" fill="#151a30">
+            <g transform="translate(500 410) scale(1)"><path d="M0 -44 L13 -22 H7 L17 -6 H-17 L-7 -22 H-13 Z M-2 -6 H2 V0 H-2Z"/><path d="M0 -44 L5 -36 L1 -37 L-3 -34 L-5 -36Z M-9 -22 L-4 -25 L0 -22 L5 -25 L9 -22Z" fill="#e8eeff"/></g>
+            <g transform="translate(536 410) scale(0.75)"><path d="M0 -44 L13 -22 H7 L17 -6 H-17 L-7 -22 H-13 Z M-2 -6 H2 V0 H-2Z"/><path d="M0 -44 L5 -36 L1 -37 L-3 -34 L-5 -36Z M-9 -22 L-4 -25 L0 -22 L5 -25 L9 -22Z" fill="#e8eeff"/></g>
+            <g transform="translate(612 410) scale(0.9)"><path d="M0 -44 L13 -22 H7 L17 -6 H-17 L-7 -22 H-13 Z M-2 -6 H2 V0 H-2Z"/><path d="M0 -44 L5 -36 L1 -37 L-3 -34 L-5 -36Z M-9 -22 L-4 -25 L0 -22 L5 -25 L9 -22Z" fill="#e8eeff"/></g>
+            <g transform="translate(940 410) scale(1.15)"><path d="M0 -44 L13 -22 H7 L17 -6 H-17 L-7 -22 H-13 Z M-2 -6 H2 V0 H-2Z"/><path d="M0 -44 L5 -36 L1 -37 L-3 -34 L-5 -36Z M-9 -22 L-4 -25 L0 -22 L5 -25 L9 -22Z" fill="#e8eeff"/></g>
+            <g transform="translate(972 410) scale(0.8)"><path d="M0 -44 L13 -22 H7 L17 -6 H-17 L-7 -22 H-13 Z M-2 -6 H2 V0 H-2Z"/><path d="M0 -44 L5 -36 L1 -37 L-3 -34 L-5 -36Z M-9 -22 L-4 -25 L0 -22 L5 -25 L9 -22Z" fill="#e8eeff"/></g>
+          </g>
+    <path d="M0 412 Q120 396 260 404 Q360 388 470 410 Z" fill="url(#hn-snowcap)" opacity=".85"/>
+        <path d="M1040 412 L1060 330 Q1080 300 1110 296 L1600 250 V412Z" fill="#232338"/>
+    <path d="M1046 400 L1060 330 Q1080 300 1110 296 L1600 250 V352 L1090 390 Q1056 394 1046 400 Z" fill="url(#hn-plateau)"/><path d="M1060 330 Q1080 300 1110 296 L1600 250" fill="none" stroke="#f4f7ff" stroke-width="4" stroke-linecap="round" opacity=".7"/><path d="M1180 330 q60 -10 120 -4 M1380 300 q50 -6 110 -2 M1120 360 q40 -6 90 -2" stroke="#8f9abd" stroke-width="3" stroke-linecap="round" fill="none" opacity=".5"/>    <path d="M1000 700 L980 600 Q960 520 1000 470 L1020 420 Q1040 392 1090 388 L1600 350 V2700 H980Z" fill="url(#hn-face)"/>
+    <path d="M1020 420 Q1040 392 1090 388 L1600 350 V372 L1110 404 Q1060 410 1036 438Z" fill="url(#hn-lit)"/>
+    <path d="M1090 404 L1150 400 L1130 520 L1180 600 L1100 700 H1040 L1060 560Z" fill="url(#hn-shade)" opacity=".75"/>
+    <path d="M1250 394 L1320 390 L1300 500 L1340 580 L1290 700 H1230 L1260 560 L1240 470Z" fill="url(#hn-shade)" opacity=".6"/>
+    <path d="M1440 382 L1520 376 L1500 470 L1540 560 L1500 700 H1450 L1470 540 L1450 460Z" fill="url(#hn-shade)" opacity=".55"/>
+    <path d="M1150 400 L1250 394 L1240 470 L1180 520Z M1320 390 L1440 382 L1430 450 L1360 470Z" fill="#fff" opacity=".04"/>
+    <path d="M1000 470 Q1030 480 1060 470 M1180 600 Q1220 610 1260 600 M1340 580 Q1390 590 1440 576" stroke="#0f1020" stroke-width="3" fill="none" opacity=".5"/>
+        <path d="M1012 426 Q1034 388 1090 382 L1600 342 V386 L1530 390 q-10 16 -22 2 L1420 398 q-8 20 -20 2 L1290 406 q-10 18 -24 0 L1160 414 q-8 22 -20 2 L1080 420 Q1048 426 1030 452 Z" fill="url(#hn-snowcap)"/>
+    <path d="M1030 448 l-4 16 l-4 -14 M1062 422 l-3 14 l-4 -13 M1140 418 l-3 18 l-4 -17 M1330 404 l-3 13 l-4 -12" fill="#e9f0ff" stroke="#e9f0ff" stroke-width="2" stroke-linejoin="round" opacity=".9"/>
+    <path d="M998 464 Q1030 472 1062 462 M1178 594 Q1220 602 1262 592 M1338 574 Q1390 582 1442 568" stroke="#dfe7fb" stroke-width="5" stroke-linecap="round" fill="none" opacity=".75"/>
+            <g class="hn-sleigh">
+      <g class="hn-sleigh-body" fill="#100d1f" stroke="#100d1f" stroke-linecap="round" stroke-linejoin="round">
+                <g class="hn-deer" transform="translate(0 0)">
+          <ellipse cx="0" cy="0" rx="20" ry="8" stroke="none"/>
+          <path d="M-14 -3 L-24 -15 L-32 -17 L-36 -13 L-28 -9 L-18 3 Z" stroke-width="1"/>
+          <path d="M-25 -16 l-3 -9 l-5 -3 M-28 -22 l3 -5 M-23 -16 l2 -9 l5 -2" fill="none" stroke-width="2"/>
+          <path d="M-12 4 l-11 6 l-4 -2 M-8 5 l-9 9 M12 4 l11 5 l5 -1 M16 3 l13 2" fill="none" stroke-width="3.2"/>
+          <path d="M19 -3 l5 -3" fill="none" stroke-width="3"/>
+        </g>
+                <g class="hn-deer" transform="translate(64 4)">
+          <ellipse cx="0" cy="0" rx="20" ry="8" stroke="none"/>
+          <path d="M-14 -3 L-24 -15 L-32 -17 L-36 -13 L-28 -9 L-18 3 Z" stroke-width="1"/>
+          <path d="M-25 -16 l-3 -9 l-5 -3 M-28 -22 l3 -5 M-23 -16 l2 -9 l5 -2" fill="none" stroke-width="2"/>
+          <path d="M-12 4 l-11 6 l-4 -2 M-8 5 l-9 9 M12 4 l11 5 l5 -1 M16 3 l13 2" fill="none" stroke-width="3.2"/>
+          <path d="M19 -3 l5 -3" fill="none" stroke-width="3"/>
+        </g>
+                <g class="hn-deer" transform="translate(128 0)">
+          <ellipse cx="0" cy="0" rx="20" ry="8" stroke="none"/>
+          <path d="M-14 -3 L-24 -15 L-32 -17 L-36 -13 L-28 -9 L-18 3 Z" stroke-width="1"/>
+          <path d="M-25 -16 l-3 -9 l-5 -3 M-28 -22 l3 -5 M-23 -16 l2 -9 l5 -2" fill="none" stroke-width="2"/>
+          <path d="M-12 4 l-11 6 l-4 -2 M-8 5 l-9 9 M12 4 l11 5 l5 -1 M16 3 l13 2" fill="none" stroke-width="3.2"/>
+          <path d="M19 -3 l5 -3" fill="none" stroke-width="3"/>
+        </g>
+                <g class="hn-deer" transform="translate(192 4)">
+          <ellipse cx="0" cy="0" rx="20" ry="8" stroke="none"/>
+          <path d="M-14 -3 L-24 -15 L-32 -17 L-36 -13 L-28 -9 L-18 3 Z" stroke-width="1"/>
+          <path d="M-25 -16 l-3 -9 l-5 -3 M-28 -22 l3 -5 M-23 -16 l2 -9 l5 -2" fill="none" stroke-width="2"/>
+          <path d="M-12 4 l-11 6 l-4 -2 M-8 5 l-9 9 M12 4 l11 5 l5 -1 M16 3 l13 2" fill="none" stroke-width="3.2"/>
+          <path d="M19 -3 l5 -3" fill="none" stroke-width="3"/>
+        </g>
+                <path d="M-30 -12 Q90 4 270 -2" fill="none" stroke-width="1.4" opacity=".8"/>
+        <path d="M270 -14 H330 Q344 -14 344 2 V10 H282 Q270 10 268 0 Z" stroke-width="1"/>
+        <path d="M262 22 H342 Q356 22 356 10 M284 10 V22 M330 10 V22" fill="none" stroke-width="3"/>
+        <circle cx="314" cy="-22" r="12" stroke="none"/><circle cx="308" cy="-38" r="6.5" stroke="none"/>
+        <path d="M303 -42 Q310 -56 326 -48 L318 -42 Z" stroke-width="1"/>
+        <circle cx="336" cy="-22" r="11" stroke="none"/>
+      </g>
+      <path d="M303 -42 Q310 -56 326 -48 L318 -42 Z" fill="#d7263d"/><circle cx="327" cy="-47" r="3" fill="#fff"/>
+      <circle class="hn-nose" cx="-36" cy="-13" r="3.2" fill="#ff3b4a"/>
+      <g class="hn-trail" fill="#ffe9b0"><circle cx="372" cy="0" r="2"/><circle cx="400" cy="-6" r="1.6"/><circle cx="430" cy="2" r="1.3"/><circle cx="462" cy="-4" r="1"/></g>
+    </g>
+      </svg>
+    <img class="mascot hn-m hn-m-a" src="/assets/mascot/xmas-cool.webp?v=2.103.5" alt="" width="512" height="608" loading="lazy" decoding="async" draggable="false">  <img class="mascot hn-m hn-m-b" src="/assets/mascot/xmas-wave.webp?v=2.103.5" alt="" width="512" height="608" loading="lazy" decoding="async" draggable="false">  <img class="mascot hn-m hn-m-c" src="/assets/mascot/xmas-tablet.webp?v=2.103.5" alt="" width="512" height="608" loading="lazy" decoding="async" draggable="false">  </div>
+  <span class="hn-snow hn-snow-near"></span></div>
+  <div class="container home-hero-layout">
+    <div class="home-hero-copy">
+      <a class="eyebrow" href="/login" data-reveal>
+        <span class="eyebrow-tag">New</span>
+        The web dashboard is live        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg>      </a>
+      <h1 class="display" data-reveal data-i="1">Your Discord server, <span class="text-gradient">protected before the attack.</span></h1>
+      <p class="hero-lead" data-reveal data-i="2">Protector stops raids, neutralizes nukes, quarantines every new bot and restores your server on its own. Free, multilingual, ready in a minute.</p>
+      <div class="hero-actions" data-reveal data-i="3">
+        <a class="btn btn-primary btn-lg" href="https://discord.com/oauth2/authorize?client_id=1518768862538108979" rel="noopener"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg>Add to Discord</a>
+        <a class="btn btn-secondary btn-lg" href="/guide"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5h8" /> <path d="M13 12h8" /> <path d="M13 19h8" /> <path d="m3 17 2 2 4-4" /> <path d="m3 7 2 2 4-4" /></svg>Setup guide</a>
+      </div>
+      <ul class="hero-proof" data-reveal data-i="4">
+        <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Full protection for free</li>
+        <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>English, French, Spanish, German</li>
+        <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>One-click setup</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section class="home-band">
+  <div class="container home-band-inner">
+          <p class="home-band-count"><strong>11 810</strong> servers protected · <strong>1 129 381</strong> members protected</p>
+        <dl class="home-band-stats">
+              <div><dt>Protection and management modules</dt><dd>20+</dd></div>
+              <div><dt>Between two structure backups</dt><dd>10 min</dd></div>
+              <div><dt>Languages, for the bot and the site</dt><dd>4</dd></div>
+              <div><dt>For the whole protection</dt><dd>Free</dd></div>
+          </dl>
+      </div>
+</section>
+
+<section class="home-marquee" aria-labelledby="marquee-title">
+  <header class="home-marquee-head" data-reveal>
+    <p class="kicker">They trust us</p>
+    <h2 class="h2" id="marquee-title">The biggest communities <span class="text-gradient">sleep soundly</span></h2>
+    <p class="section-lead">Servers of every size trust Protector with their security, day and night.</p>
+          <p class="home-marquee-live"><span class="dot" aria-hidden="true"></span>11 810 servers protected right now</p>
+      </header>
+          <div class="mq-row">
+      <ul class="mq-track">
+                              <li class="mq-pill">
+              <span class="mq-avatar" data-tone="4"><img src="https://cdn.discordapp.com/icons/1006312552625619005/f9994fe9948c1cf1e88af8176bad7804.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>[YGG] Young Go Gettas</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>90,149 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="0"><img src="https://cdn.discordapp.com/icons/1558525106446147635/46bf708d408348072eb3e78bc3ba2aea.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Cubex Interactive</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>26,303 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="4"><img src="https://cdn.discordapp.com/icons/1125195162969182348/aa6b01037792f1b1e1459274dbc0985e.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Missition Server</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>14,687 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/1441017623122018358/f3c000850fae3cae82bf5ef5c6667cfc.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Asylum | Games &amp; Giveaways</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>12,686 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/1454316380139683872/59b9f2f1eb4dc33dc223d8985eb20d56.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Modern Wars</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>12,533 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="2"><img src="https://cdn.discordapp.com/icons/1454164837075521558/9068d3dd916a55f4d99f073c6d2f8e5b.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Phantom Softworks ☃️</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>11,972 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="0"><img src="https://cdn.discordapp.com/icons/1343480012111745085/8f46f62234b059671970a4666a06d7b6.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Nightingale Roleplay V1</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>11,783 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1023873296388870154/c6db67421d007917eeac80a4ce8cbec2.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Viso Community Hub</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>9,945 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1553400148963500155/ff2dd18facb8d578f1b13ecef337d074.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Vault</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>9,721 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/898561725857685524/a261c03b0f4e2a5aa202983288054917.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>𝓞𝓷𝓵𝔂𝓑𝓸𝓽𝓼</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>9,714 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/1326269617072504903/a_e02504fddeb5832aefee074943c71186.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>qShadow Community [GOTH]</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>9,433 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1486930839492231259/c18383cea1c53f3f2b5b0e30d0cc0197.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>LARP</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>8,940 members</small>
+              </span>
+                          </li>
+                                        <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="4"><img src="https://cdn.discordapp.com/icons/1006312552625619005/f9994fe9948c1cf1e88af8176bad7804.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>[YGG] Young Go Gettas</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>90,149 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="0"><img src="https://cdn.discordapp.com/icons/1558525106446147635/46bf708d408348072eb3e78bc3ba2aea.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Cubex Interactive</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>26,303 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="4"><img src="https://cdn.discordapp.com/icons/1125195162969182348/aa6b01037792f1b1e1459274dbc0985e.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Missition Server</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>14,687 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/1441017623122018358/f3c000850fae3cae82bf5ef5c6667cfc.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Asylum | Games &amp; Giveaways</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>12,686 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/1454316380139683872/59b9f2f1eb4dc33dc223d8985eb20d56.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Modern Wars</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>12,533 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="2"><img src="https://cdn.discordapp.com/icons/1454164837075521558/9068d3dd916a55f4d99f073c6d2f8e5b.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Phantom Softworks ☃️</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>11,972 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="0"><img src="https://cdn.discordapp.com/icons/1343480012111745085/8f46f62234b059671970a4666a06d7b6.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Nightingale Roleplay V1</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>11,783 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1023873296388870154/c6db67421d007917eeac80a4ce8cbec2.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Viso Community Hub</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>9,945 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1553400148963500155/ff2dd18facb8d578f1b13ecef337d074.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Vault</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>9,721 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/898561725857685524/a261c03b0f4e2a5aa202983288054917.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>𝓞𝓷𝓵𝔂𝓑𝓸𝓽𝓼</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>9,714 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/1326269617072504903/a_e02504fddeb5832aefee074943c71186.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>qShadow Community [GOTH]</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>9,433 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1486930839492231259/c18383cea1c53f3f2b5b0e30d0cc0197.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>LARP</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>8,940 members</small>
+              </span>
+                          </li>
+                        </ul>
+    </div>
+          <div class="mq-row is-reverse">
+      <ul class="mq-track">
+                              <li class="mq-pill">
+              <span class="mq-avatar" data-tone="4"><img src="https://cdn.discordapp.com/icons/1420709337353027606/29096063b9ce23670cc82450c335ca4c.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Toolbox Hub</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>8,738 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="2"><img src="https://cdn.discordapp.com/icons/1560772184123768923/6740e5b008325deef10e4c9d9b73164b.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>C.D NOVA - Community Project</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>8,451 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1554464028183765073/b416996bd41bf0ce6023164fcd17f3c1.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>halfbrain</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>8,448 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1059153232783478896/84788924227ae49e5ca52c775064d88a.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Costa Dorada®</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>7,508 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1373354973127249981/a_c98743cb64a9a60ad07ad10e677399b3.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Cyto’s Domain</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>6,845 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/1414899281734799360/f505949fdebc1632c3d5a344e7a20ac2.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>bloxxia.de | 2018 - 2024</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>6,563 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="2"><img src="https://cdn.discordapp.com/icons/1574906011620352041/a_85ba28549252da982ac83638d8652bda.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>DANS ADBS</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>6,257 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="1"><img src="https://cdn.discordapp.com/icons/340628765615063040/a1cf9d6161a32125c44746cd5002e1e8.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Arkoholics United</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>5,546 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="2"><img src="https://cdn.discordapp.com/icons/1563681026578849832/61e62bc02055513eb6cd012b83b63754.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>DinoStudioz</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>5,467 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/1540736158328426587/ccce65aafceacb798f41f1d9477a7c35.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>GTA VI COMMUNITY</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>5,346 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1420656068446523445/a_9aad5629de1cc5f1e2c9cd45865a4601.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>5minit</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>5,299 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill">
+              <span class="mq-avatar" data-tone="1"><img src="https://cdn.discordapp.com/icons/1546559746402812046/670907c6201086fac396424858277795.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>AKAMA🔮</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>5,225 members</small>
+              </span>
+                          </li>
+                                        <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="4"><img src="https://cdn.discordapp.com/icons/1420709337353027606/29096063b9ce23670cc82450c335ca4c.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Toolbox Hub</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>8,738 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="2"><img src="https://cdn.discordapp.com/icons/1560772184123768923/6740e5b008325deef10e4c9d9b73164b.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>C.D NOVA - Community Project</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>8,451 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1554464028183765073/b416996bd41bf0ce6023164fcd17f3c1.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>halfbrain</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>8,448 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1059153232783478896/84788924227ae49e5ca52c775064d88a.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Costa Dorada®</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>7,508 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1373354973127249981/a_c98743cb64a9a60ad07ad10e677399b3.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Cyto’s Domain</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>6,845 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/1414899281734799360/f505949fdebc1632c3d5a344e7a20ac2.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>bloxxia.de | 2018 - 2024</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>6,563 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="2"><img src="https://cdn.discordapp.com/icons/1574906011620352041/a_85ba28549252da982ac83638d8652bda.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>DANS ADBS</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>6,257 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="1"><img src="https://cdn.discordapp.com/icons/340628765615063040/a1cf9d6161a32125c44746cd5002e1e8.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>Arkoholics United</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>5,546 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="2"><img src="https://cdn.discordapp.com/icons/1563681026578849832/61e62bc02055513eb6cd012b83b63754.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>DinoStudioz</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>5,467 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="3"><img src="https://cdn.discordapp.com/icons/1540736158328426587/ccce65aafceacb798f41f1d9477a7c35.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>GTA VI COMMUNITY</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>5,346 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="5"><img src="https://cdn.discordapp.com/icons/1420656068446523445/a_9aad5629de1cc5f1e2c9cd45865a4601.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>5minit</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>5,299 members</small>
+              </span>
+                          </li>
+                      <li class="mq-pill" aria-hidden="true">
+              <span class="mq-avatar" data-tone="1"><img src="https://cdn.discordapp.com/icons/1546559746402812046/670907c6201086fac396424858277795.png?size=128" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+              <span class="mq-text">
+                <strong>AKAMA🔮</strong>
+                <small><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg>5,225 members</small>
+              </span>
+                          </li>
+                        </ul>
+    </div>
+  </section>
+
+<div class="home-after">
+  <div class="home-floaters" aria-hidden="true">
+    <img class="hf hf-1" src="/assets/shield-blur-1.webp?v=2.103.5" alt="" width="900" height="900">
+    <img class="hf hf-2" src="/assets/shield-blur-2.webp?v=2.103.5" alt="" width="900" height="900">
+    <img class="hf hf-3" src="/assets/shield-blur-1.webp?v=2.103.5" alt="" width="900" height="900">
+  </div>
+
+
+<section class="section home-zig" id="features">
+  <div class="container">
+    <header class="section-head is-center" data-reveal>
+      <p class="kicker">Features</p>
+      <h2 class="h2">Every attack already has an answer.</h2>
+      <p class="section-lead">Protector watches joins, messages, bots and the audit log around the clock. When something goes wrong, it acts within seconds and tells you exactly what it did.</p>
+    </header>
+
+    <article class="zig" data-reveal>
+      <div class="zig-text">
+        <p class="kicker">Anti-raid</p>
+        <h3 class="h2">Anti-raid</h3>
+        <p class="section-lead">A wave of joins? The server locks down and brand-new accounts stay outside.</p>
+      </div>
+      <div class="zig-visual">
+        <img class="mascot zig-mascot zig-mascot-tr" src="/assets/mascot/angry.webp?v=2.103.5" alt="" width="512" height="512" loading="lazy" decoding="async" draggable="false">        <div class="console" data-console>
+          <div class="console-head">
+            <span class="console-channel"><span class="hash">#</span>logs-protector</span>
+            <span class="status-pill"><span class="pulse"></span>Server protected</span>
+          </div>
+          <ol class="console-feed" data-feed aria-label="Sample security log" data-now="just now" data-minutes="{n} min">
+                          <li class="event" data-tone="danger">
+                <span class="event-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m4.243 5.21 14.39 12.472" /></svg></span>
+                <span class="event-body"><strong>Raid blocked</strong><span>48 accounts created yesterday stopped at the door</span></span>
+                <time data-ago="0">just now</time>
+              </li>
+                          <li class="event" data-tone="warn">
+                <span class="event-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></svg></span>
+                <span class="event-body"><strong>Bot quarantined</strong><span>NukeBot is waiting for the owner&#039;s approval</span></span>
+                <time data-ago="7">7 min</time>
+              </li>
+                          <li class="event" data-tone="danger">
+                <span class="event-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7" /> <path d="M15 7h2a5 5 0 0 1 4 8" /> <line x1="8" x2="12" y1="12" y2="12" /> <line x1="2" x2="22" y1="2" y2="22" /></svg></span>
+                <span class="event-body"><strong>Scam link removed</strong><span>Fake Nitro posted in #general</span></span>
+                <time data-ago="14">14 min</time>
+              </li>
+                          <li class="event" data-tone="ok">
+                <span class="event-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></svg></span>
+                <span class="event-body"><strong>Channels restored</strong><span>12 channels and their permissions rebuilt</span></span>
+                <time data-ago="21">21 min</time>
+              </li>
+                          <li class="event" data-tone="violet" hidden>
+                <span class="event-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="17" x2="22" y1="8" y2="13" /> <line x1="22" x2="17" y1="8" y2="13" /></svg></span>
+                <span class="event-body"><strong>Impersonation detected</strong><span>An account copied a moderator&#039;s name</span></span>
+                <time data-ago="28">28 min</time>
+              </li>
+                          <li class="event" data-tone="danger" hidden>
+                <span class="event-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2" /> <path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06" /> <path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8" /></svg></span>
+                <span class="event-body"><strong>Webhook deleted</strong><span>It was posting spam in #announcements</span></span>
+                <time data-ago="35">35 min</time>
+              </li>
+                          <li class="event" data-tone="ok" hidden>
+                <span class="event-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m16 9-5.5 5.5L8 12" /></svg></span>
+                <span class="event-body"><strong>Member verified</strong><span>Captcha solved, access granted</span></span>
+                <time data-ago="42">42 min</time>
+              </li>
+                          <li class="event" data-tone="warn" hidden>
+                <span class="event-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /> <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /></svg></span>
+                <span class="event-body"><strong>Coordinated raid stopped</strong><span>9 accounts were posting the same message</span></span>
+                <time data-ago="49">49 min</time>
+              </li>
+                      </ol>
+          <div class="console-foot">
+            <div class="meter"><span>Anti-raid</span><b>Active</b></div>
+            <div class="meter"><span>Anti-nuke</span><b>Active</b></div>
+            <div class="meter"><span>Backup</span><b>4 min ago</b></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="zig is-reverse" data-reveal>
+      <div class="zig-text">
+        <p class="kicker">Anti-nuke</p>
+        <h3 class="h2">Anti-nuke and restore</h3>
+        <p class="section-lead">Channels or roles deleted in a row: the attacker loses their powers, then channels, permissions and recent messages are rebuilt as they were.</p>
+      </div>
+      <div class="zig-visual">
+        <img class="mascot zig-mascot zig-mascot-tl" src="/assets/mascot/thumbs-up.webp?v=2.103.5" alt="" width="512" height="512" loading="lazy" decoding="async" draggable="false">        <div class="card zig-card">
+          <div class="viz viz-restore" aria-hidden="true">
+                          <div class="viz-row" data-i="0"><span class="hash">#</span>general<span class="state"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></svg>Restored</span></div>
+                          <div class="viz-row" data-i="1"><span class="hash">#</span>announcements<span class="state"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></svg>Restored</span></div>
+                          <div class="viz-row" data-i="2"><span class="hash">#</span>rules<span class="state"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></svg>Restored</span></div>
+                      </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="zig" data-reveal>
+      <div class="zig-text">
+        <p class="kicker">Quarantine</p>
+        <h3 class="h2">Bot quarantine</h3>
+        <p class="section-lead">Every new bot joins with no permissions until the owner approves it.</p>
+      </div>
+      <div class="zig-visual">
+        <img class="mascot zig-mascot zig-mascot-tr" src="/assets/mascot/thinking.webp?v=2.103.5" alt="" width="512" height="512" loading="lazy" decoding="async" draggable="false">        <div class="card zig-card">
+          <div class="viz viz-bot" aria-hidden="true">
+            <span class="viz-avatar"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></svg><span class="lock"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg></span></span>
+            <div><strong>NukeBot</strong><span>Waiting for approval</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="zig is-reverse" data-reveal>
+      <div class="zig-text">
+        <p class="kicker">Verification</p>
+        <h3 class="h2">Member verification</h3>
+        <p class="section-lead">Button or image captcha: new members see nothing of the server until they are verified.</p>
+      </div>
+      <div class="zig-visual">
+        <img class="mascot zig-mascot zig-mascot-tl" src="/assets/mascot/cool.webp?v=2.103.5" alt="" width="512" height="512" loading="lazy" decoding="async" draggable="false">        <div class="card zig-card">
+          <div class="viz viz-captcha" aria-hidden="true">
+            <span class="viz-code">K7M2Q</span>
+            <span class="badge" data-tone="ok"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Verified</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="zig" data-reveal>
+      <div class="zig-text">
+        <p class="kicker">Dashboard</p>
+        <h3 class="h2">Control your protections from your browser.</h3>
+        <p class="section-lead">Log in with Discord, pick a server and turn each module on or off in one click, even from your phone.</p>
+        <ul class="check-list">
+                      <li>
+              <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></svg></span>
+              <div><strong>The site never touches your server</strong><span>Every change is sent to Protector, which checks your Discord permissions again before applying it.</span></div>
+            </li>
+                      <li>
+              <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="16" r="1" /> <rect x="3" y="10" width="18" height="12" rx="2" /> <path d="M7 10V7a5 5 0 0 1 10 0v3" /></svg></span>
+              <div><strong>Critical protections stay locked</strong><span>Anti-raid, anti-nuke and anti-spam can only be turned off by the owner or their security role.</span></div>
+            </li>
+                      <li>
+              <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg></span>
+              <div><strong>Everything is logged</strong><span>Every change shows up in your log channel, with its author.</span></div>
+            </li>
+                  </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/login"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1" /> <rect width="7" height="5" x="14" y="3" rx="1" /> <rect width="7" height="9" x="14" y="12" rx="1" /> <rect width="7" height="5" x="3" y="16" rx="1" /></svg>Open the dashboard</a>
+        </div>
+      </div>
+      <div class="zig-visual">
+        <img class="mascot zig-mascot zig-mascot-tr" src="/assets/mascot/laptop.webp?v=2.103.5" alt="" width="512" height="512" loading="lazy" decoding="async" draggable="false">        <div class="mock" data-demo>
+          <div class="mock-head">
+            <span class="server-avatar">RS</span>
+            <div><strong>Radiant Squad</strong><small>1 284 members</small></div>
+            <span class="status-pill"><span class="pulse"></span>Protector is connected</span>
+          </div>
+          <div class="mock-body">
+                          <div class="mock-row">
+                <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="M12 8v4" /> <path d="M12 16h.01" /></svg></span>
+                <div>
+                  <strong>Anti-raid <span class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>Protected</span></strong>
+                  <small>Locks the server during a wave of joins</small>
+                </div>
+                <button class="switch" type="button" role="switch" aria-checked="true" aria-label="Anti-raid" data-demo-switch><span class="switch-knob"></span></button>
+              </div>
+                          <div class="mock-row">
+                <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="13" r="9" /> <path d="M14.35 4.65 16.3 2.7a2.41 2.41 0 0 1 3.4 0l1.6 1.6a2.4 2.4 0 0 1 0 3.4l-1.95 1.95" /> <path d="m22 2-1.5 1.5" /></svg></span>
+                <div>
+                  <strong>Anti-nuke <span class="badge"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>Protected</span></strong>
+                  <small>Neutralizes the attacker and restores the structure</small>
+                </div>
+                <button class="switch" type="button" role="switch" aria-checked="true" aria-label="Anti-nuke" data-demo-switch><span class="switch-knob"></span></button>
+              </div>
+                          <div class="mock-row">
+                <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49" /> <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /> <path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /> <path d="m2 2 20 20" /></svg></span>
+                <div>
+                  <strong>NSFW filter</strong>
+                  <small>Blocks explicit text and images</small>
+                </div>
+                <button class="switch" type="button" role="switch" aria-checked="true" aria-label="NSFW filter" data-demo-switch><span class="switch-knob"></span></button>
+              </div>
+                          <div class="mock-row">
+                <span class="chip-icon" data-tone="info"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg></span>
+                <div>
+                  <strong>Event log</strong>
+                  <small>Records every change to the server</small>
+                </div>
+                <button class="switch" type="button" role="switch" aria-checked="false" aria-label="Event log" data-demo-switch><span class="switch-knob"></span></button>
+              </div>
+                      </div>
+          <div class="mock-foot"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></svg>Every request is checked again by Protector on Discord</div>
+        </div>
+      </div>
+    </article>
+
+    <div class="home-more" data-reveal>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /> <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /></svg></span>
+          <div><h3>Anti-spam and coordinated raids</h3><p>Flooding, mass mentions, giant messages and the same text posted by several accounts.</p></div>
+        </div>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7" /> <path d="M15 7h2a5 5 0 0 1 4 8" /> <line x1="8" x2="12" y1="12" y2="12" /> <line x1="2" x2="22" y1="2" y2="22" /></svg></span>
+          <div><h3>Anti-phishing</h3><p>Fake Nitro, account stealers and lookalike domains are removed before the first click.</p></div>
+        </div>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="16" r="1" /> <rect x="3" y="10" width="18" height="12" rx="2" /> <path d="M7 10V7a5 5 0 0 1 10 0v3" /></svg></span>
+          <div><h3>Protected modules</h3><p>Critical protections can only be turned off by the owner or the security role that only they can give.</p></div>
+        </div>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49" /> <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /> <path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /> <path d="m2 2 20 20" /></svg></span>
+          <div><h3>NSFW filter</h3><p>Explicit text and images blocked, with on-device image analysis.</p></div>
+        </div>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 11 2 2 4-4" /> <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /></svg></span>
+          <div><h3>Staff guard</h3><p>A sensitive role given to a risky account is taken back.</p></div>
+        </div>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" /> <path d="M14 13.12c0 2.38 0 6.38-1 8.88" /> <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" /> <path d="M2 12a10 10 0 0 1 18-6" /> <path d="M2 16h.01" /> <path d="M21.8 16c.2-2 .131-5.354 0-6" /> <path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2" /> <path d="M8.65 22c.21-.66.45-1.32.57-2" /> <path d="M9 6.8a6 6 0 0 1 9 5.2v2" /></svg></span>
+          <div><h3>Anti-impersonation</h3><p>Copies of staff names or avatars are spotted.</p></div>
+        </div>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg></span>
+          <div><h3>Event log</h3><p>13 categories, with the author of every change.</p></div>
+        </div>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="5" x="2" y="3" rx="1" /> <path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" /> <path d="M10 12h4" /></svg></span>
+          <div><h3>Backups</h3><p>Roles, channels, permissions and messages, restorable on demand.</p></div>
+        </div>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" /> <path d="M13 5v2" /> <path d="M13 17v2" /> <path d="M13 11v2" /></svg></span>
+          <div><h3>Support tickets</h3><p>Private channels, internal notes and transcripts.</p></div>
+        </div>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1" /> <rect x="2" y="16" width="6" height="6" rx="1" /> <rect x="9" y="2" width="6" height="6" rx="1" /> <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" /> <path d="M12 12V8" /></svg></span>
+          <div><h3>Multi-server network</h3><p>Bans and logs shared across your servers.</p></div>
+        </div>
+              <div class="home-more-item">
+          <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2" /> <path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06" /> <path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8" /></svg></span>
+          <div><h3>Outgoing webhook</h3><p>Every incident sent to your own server, signed.</p></div>
+        </div>
+          </div>
+  </div>
+</section>
+
+<section class="section-tight" id="stats" aria-labelledby="gstats-title">
+  <div class="container gstats">
+    <header class="section-head is-center" data-reveal>
+      <p class="kicker">Protector in numbers</p>
+      <h2 class="h2" id="gstats-title">Protector statistics</h2>
+      <p class="lead">What Protector did in the last 30 days, across all servers. Totals only: no server name, no member.</p>
+    </header>
+              <section class="card stats-card" aria-labelledby="stats-title">
+  <div class="stats-head">
+    <h2 id="stats-title"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg>All servers, last 30 days</h2>
+    <p class="hint">Since Dec 1, 2026, updated every 5 minutes.</p>
+  </div>
+  <div class="stats-kpis">
+          <div class="stats-kpi" data-kpi="sanctions">
+        <span class="stats-kpi-label"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 13-8.381 8.38a1 1 0 0 1-3.001-3l8.384-8.381" /> <path d="m16 16 6-6" /> <path d="m21.5 10.5-8-8" /> <path d="m8 8 6-6" /> <path d="m8.5 7.5 8 8" /></svg>Sanctions</span>
+        <strong>41 162</strong>
+        <span class="stats-kpi-sub">255 warns · 18192 mutes · 10209 kicks · 12506 bans</span>
+      </div>
+          <div class="stats-kpi" data-kpi="auto">
+        <span class="stats-kpi-label"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z" /></svg>Automatic</span>
+        <strong>685</strong>
+        <span class="stats-kpi-sub">2 % of sanctions, taken by Protector</span>
+      </div>
+          <div class="stats-kpi" data-kpi="attacks">
+        <span class="stats-kpi-label"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="M12 8v4" /> <path d="M12 16h.01" /></svg>Attacks blocked</span>
+        <strong>2 173</strong>
+        <span class="stats-kpi-sub">167 raids · 453 nukes</span>
+      </div>
+          <div class="stats-kpi" data-kpi="reports">
+        <span class="stats-kpi-label"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></svg>Reports</span>
+        <strong>12</strong>
+        <span class="stats-kpi-sub">sent on all servers</span>
+      </div>
+      </div>
+  <div class="stats-chart">
+        <svg class="stats-bars" viewBox="0 0 300 64" preserveAspectRatio="none" role="img" aria-label="Sanctions and blocked attacks, day by day">
+              <g>
+          <title>Dec 1, 2026: 1137 sanction(s), 58 attack(s)</title>
+          <rect class="stats-bar-bg" x="1" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="1" y="31" width="8" height="33"/>          <rect class="stats-bar-a" x="1" y="29" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 2, 2026: 1097 sanction(s), 41 attack(s)</title>
+          <rect class="stats-bar-bg" x="11" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="11" y="32" width="8" height="32"/>          <rect class="stats-bar-a" x="11" y="30" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 3, 2026: 992 sanction(s), 53 attack(s)</title>
+          <rect class="stats-bar-bg" x="21" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="21" y="35" width="8" height="29"/>          <rect class="stats-bar-a" x="21" y="33" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 4, 2026: 1156 sanction(s), 44 attack(s)</title>
+          <rect class="stats-bar-bg" x="31" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="31" y="31" width="8" height="33"/>          <rect class="stats-bar-a" x="31" y="29" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 5, 2026: 1219 sanction(s), 53 attack(s)</title>
+          <rect class="stats-bar-bg" x="41" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="41" y="29" width="8" height="35"/>          <rect class="stats-bar-a" x="41" y="27" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 6, 2026: 1485 sanction(s), 107 attack(s)</title>
+          <rect class="stats-bar-bg" x="51" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="51" y="21" width="8" height="43"/>          <rect class="stats-bar-a" x="51" y="18" width="8" height="3"/>        </g>
+              <g>
+          <title>Dec 7, 2026: 1271 sanction(s), 79 attack(s)</title>
+          <rect class="stats-bar-bg" x="61" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="61" y="27" width="8" height="37"/>          <rect class="stats-bar-a" x="61" y="25" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 8, 2026: 1171 sanction(s), 74 attack(s)</title>
+          <rect class="stats-bar-bg" x="71" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="71" y="30" width="8" height="34"/>          <rect class="stats-bar-a" x="71" y="28" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 9, 2026: 1160 sanction(s), 77 attack(s)</title>
+          <rect class="stats-bar-bg" x="81" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="81" y="31" width="8" height="33"/>          <rect class="stats-bar-a" x="81" y="29" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 10, 2026: 1047 sanction(s), 98 attack(s)</title>
+          <rect class="stats-bar-bg" x="91" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="91" y="34" width="8" height="30"/>          <rect class="stats-bar-a" x="91" y="31" width="8" height="3"/>        </g>
+              <g>
+          <title>Dec 11, 2026: 1020 sanction(s), 88 attack(s)</title>
+          <rect class="stats-bar-bg" x="101" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="101" y="35" width="8" height="29"/>          <rect class="stats-bar-a" x="101" y="32" width="8" height="3"/>        </g>
+              <g>
+          <title>Dec 12, 2026: 1518 sanction(s), 106 attack(s)</title>
+          <rect class="stats-bar-bg" x="111" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="111" y="20" width="8" height="44"/>          <rect class="stats-bar-a" x="111" y="17" width="8" height="3"/>        </g>
+              <g>
+          <title>Dec 13, 2026: 1454 sanction(s), 105 attack(s)</title>
+          <rect class="stats-bar-bg" x="121" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="121" y="22" width="8" height="42"/>          <rect class="stats-bar-a" x="121" y="19" width="8" height="3"/>        </g>
+              <g>
+          <title>Dec 14, 2026: 1169 sanction(s), 181 attack(s)</title>
+          <rect class="stats-bar-bg" x="131" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="131" y="30" width="8" height="34"/>          <rect class="stats-bar-a" x="131" y="25" width="8" height="5"/>        </g>
+              <g>
+          <title>Dec 15, 2026: 1099 sanction(s), 49 attack(s)</title>
+          <rect class="stats-bar-bg" x="141" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="141" y="32" width="8" height="32"/>          <rect class="stats-bar-a" x="141" y="30" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 16, 2026: 1051 sanction(s), 44 attack(s)</title>
+          <rect class="stats-bar-bg" x="151" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="151" y="34" width="8" height="30"/>          <rect class="stats-bar-a" x="151" y="32" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 17, 2026: 1042 sanction(s), 44 attack(s)</title>
+          <rect class="stats-bar-bg" x="161" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="161" y="34" width="8" height="30"/>          <rect class="stats-bar-a" x="161" y="32" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 18, 2026: 1115 sanction(s), 50 attack(s)</title>
+          <rect class="stats-bar-bg" x="171" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="171" y="32" width="8" height="32"/>          <rect class="stats-bar-a" x="171" y="30" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 19, 2026: 1367 sanction(s), 66 attack(s)</title>
+          <rect class="stats-bar-bg" x="181" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="181" y="25" width="8" height="39"/>          <rect class="stats-bar-a" x="181" y="23" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 20, 2026: 1597 sanction(s), 61 attack(s)</title>
+          <rect class="stats-bar-bg" x="191" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="191" y="18" width="8" height="46"/>          <rect class="stats-bar-a" x="191" y="16" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 21, 2026: 1585 sanction(s), 70 attack(s)</title>
+          <rect class="stats-bar-bg" x="201" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="201" y="18" width="8" height="46"/>          <rect class="stats-bar-a" x="201" y="16" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 22, 2026: 1641 sanction(s), 73 attack(s)</title>
+          <rect class="stats-bar-bg" x="211" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="211" y="17" width="8" height="47"/>          <rect class="stats-bar-a" x="211" y="15" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 23, 2026: 1690 sanction(s), 63 attack(s)</title>
+          <rect class="stats-bar-bg" x="221" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="221" y="15" width="8" height="49"/>          <rect class="stats-bar-a" x="221" y="13" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 24, 2026: 1662 sanction(s), 49 attack(s)</title>
+          <rect class="stats-bar-bg" x="231" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="231" y="16" width="8" height="48"/>          <rect class="stats-bar-a" x="231" y="14" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 25, 2026: 1330 sanction(s), 68 attack(s)</title>
+          <rect class="stats-bar-bg" x="241" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="241" y="26" width="8" height="38"/>          <rect class="stats-bar-a" x="241" y="24" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 26, 2026: 1933 sanction(s), 61 attack(s)</title>
+          <rect class="stats-bar-bg" x="251" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="251" y="8" width="8" height="56"/>          <rect class="stats-bar-a" x="251" y="6" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 27, 2026: 1897 sanction(s), 57 attack(s)</title>
+          <rect class="stats-bar-bg" x="261" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="261" y="9" width="8" height="55"/>          <rect class="stats-bar-a" x="261" y="7" width="8" height="2"/>        </g>
+              <g>
+          <title>Dec 28, 2026: 2055 sanction(s), 98 attack(s)</title>
+          <rect class="stats-bar-bg" x="271" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="271" y="5" width="8" height="59"/>          <rect class="stats-bar-a" x="271" y="2" width="8" height="3"/>        </g>
+              <g>
+          <title>Dec 29, 2026: 2139 sanction(s), 87 attack(s)</title>
+          <rect class="stats-bar-bg" x="281" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="281" y="3" width="8" height="61"/>          <rect class="stats-bar-a" x="281" y="0" width="8" height="3"/>        </g>
+              <g>
+          <title>Dec 30, 2026: 1063 sanction(s), 69 attack(s)</title>
+          <rect class="stats-bar-bg" x="291" y="0" width="8" height="64"/>
+          <rect class="stats-bar-s" x="291" y="33" width="8" height="31"/>          <rect class="stats-bar-a" x="291" y="31" width="8" height="2"/>        </g>
+          </svg>
+    <div class="stats-legend">
+      <span><i class="stats-swatch" data-series="s"></i>Sanctions</span>
+      <span><i class="stats-swatch" data-series="a"></i>Blocked attacks</span>
+      <span class="subtle">Busiest day: 2226</span>
+    </div>
+  </div>
+</section>
+        <p class="config-hint"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></svg><span>Numbers recomputed every 10 minutes from what Protector sends to the website. Bot availability: <a class="link" href="/status">Bot status</a></span></p>
+  </div>
+</section>
+
+
+<section class="section steps-chapter">
+  <div class="container">
+    <header class="section-head is-center mascot-head" data-reveal>
+      <img class="mascot mascot-side mascot-side-right" src="/assets/mascot/tablet.webp?v=2.103.5" alt="" width="512" height="512" loading="lazy" decoding="async" draggable="false">      <p class="kicker">Getting started</p>
+      <h2 class="h2">Protected in under a minute.</h2>
+    </header>
+    <ol class="steps">
+              <li class="step" data-reveal data-i="0">
+          <span class="step-num"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></span>
+          <h3>Add Protector</h3>
+          <p>Invite it to your server and move its role to the top of the list.</p>
+        </li>
+              <li class="step" data-reveal data-i="1">
+          <span class="step-num"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z" /></svg></span>
+          <h3>Run /autoconfig</h3>
+          <p>Pick a protection level: modules, log channel and verification set themselves up.</p>
+        </li>
+              <li class="step" data-reveal data-i="2">
+          <span class="step-num"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 17H5" /> <path d="M19 7h-9" /> <circle cx="17" cy="17" r="3" /> <circle cx="7" cy="7" r="3" /></svg></span>
+          <h3>Fine-tune anytime</h3>
+          <p>Adjust each module with /config on Discord, or from the dashboard.</p>
+        </li>
+          </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container promo-grid">
+    <a class="card promo-card card-link spotlight" href="https://discord.gg/protector" rel="noopener" target="_blank" data-reveal>
+      <span class="chip-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></svg></span>
+      <h3>Ran into a raider or a scammer?</h3>
+      <p>Report them to the Protector team with your screenshots, then follow your report until a decision is made.</p>
+      <span class="link-arrow">Report a user<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></span>
+      <svg class="deco" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></svg>    </a>
+    <a class="card promo-card card-link spotlight" href="/security" data-reveal data-i="1">
+      <span class="chip-icon" data-tone="ok"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /> <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg></span>
+      <h3>Make your account and server hard to break into.</h3>
+      <p>Two-factor authentication, permissions, bots, invites: the checklist that closes the doors attackers actually use.</p>
+      <span class="link-arrow">See the tips<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></span>
+      <svg class="deco" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></svg>    </a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container-narrow">
+    <header class="section-head is-center mascot-head" data-reveal>
+      <img class="mascot mascot-side mascot-side-left" src="/assets/mascot/thinking.webp?v=2.103.5" alt="" width="512" height="512" loading="lazy" decoding="async" draggable="false">      <p class="kicker">FAQ</p>
+      <h2 class="h2">What people ask us.</h2>
+    </header>
+    <div class="accordion" data-reveal>
+              <details class="accordion-item" open>
+          <summary>Is Protector really free?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="accordion-body"><p>Yes. All protection, moderation (AI included) and management features are free, with no member limit. Premium plans only add optional tools, such as real-time analysis or the outgoing webhook.</p></div>
+        </details>
+              <details class="accordion-item">
+          <summary>Why must the Protector role be at the top?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="accordion-body"><p>Discord never lets a role act on a role above it. If Protector&#039;s role is too low, it can neither punish an attacker nor restore your channels. The /diagnostic command tells you exactly what is missing.</p></div>
+        </details>
+              <details class="accordion-item">
+          <summary>Can a rogue administrator turn the protections off?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="accordion-body"><p>No. Anti-raid, anti-nuke, anti-spam, anti-webhook, bot quarantine and coordinated raid detection can only be changed by the server owner, or by a security role that only the owner can give.</p></div>
+        </details>
+              <details class="accordion-item">
+          <summary>Can the dashboard be used against my server?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="accordion-body"><p>The site has no direct access to Discord. It stores a request, which Protector picks up, checks again on Discord (membership, permissions, protected modules), then applies or refuses.</p></div>
+        </details>
+              <details class="accordion-item">
+          <summary>What happens if my server gets nuked?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="accordion-body"><p>Protector strips the attacker&#039;s powers, alerts the owner, then rebuilds channels, roles, permissions and recent messages from its latest backup.</p></div>
+        </details>
+              <details class="accordion-item">
+          <summary>What data does Protector keep?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="accordion-body"><p>Only what it needs: your server configuration, the moderation record and structure backups. Messages are analyzed in real time without being stored, except for the cases detailed in the privacy policy.</p></div>
+        </details>
+          </div>
+  </div>
+</section>
+
+<section class="home-final">
+  <div class="container">
+    <div class="home-final-band" data-reveal>
+      <img class="mascot home-final-a" src="/assets/mascot/cheer.webp?v=2.103.5" alt="" width="512" height="512" loading="lazy" decoding="async" draggable="false">      <img class="mascot home-final-b" src="/assets/mascot/thumbs-up.webp?v=2.103.5" alt="" width="512" height="512" loading="lazy" decoding="async" draggable="false">      <h2 class="h2">Don&#039;t let the next raid decide for you.</h2>
+      <p>Add Protector, run /autoconfig, and your server is protected before your break is over.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light btn-lg" href="https://discord.com/oauth2/authorize?client_id=1518768862538108979" rel="noopener"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="M12 5v14" /></svg>Add to Discord</a>
+        <a class="btn btn-onbrand btn-lg" href="https://discord.gg/protector" rel="noopener" target="_blank"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m4.93 4.93 4.24 4.24" /> <path d="m14.83 9.17 4.24-4.24" /> <path d="m14.83 14.83 4.24 4.24" /> <path d="m9.17 14.83-4.24 4.24" /> <circle cx="12" cy="12" r="4" /></svg>Join support</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="egg-spot" aria-label="A secret?">
+  <button class="egg-btn" type="button" data-egg="{&quot;start&quot;:&quot;/egg/start&quot;,&quot;claim&quot;:&quot;/egg/claim&quot;,&quot;csrf&quot;:&quot;6f9bada245eff2c7d7df05ff8c8b706ca117db8bb4b5fd94ad210e39856f31c2&quot;,&quot;logged&quot;:false,&quot;voice&quot;:&quot;/assets/egg/voice-en.mp3?v=2.103.5&quot;,&quot;cues&quot;:[[0.25,2.35],[2.9,7.38],[8.33,11.56],[12.16,16.8]],&quot;mascot&quot;:{&quot;wave&quot;:&quot;/assets/mascot/wave.webp?v=2.103.5&quot;,&quot;running&quot;:&quot;/assets/mascot/running.webp?v=2.103.5&quot;,&quot;angry&quot;:&quot;/assets/mascot/angry.webp?v=2.103.5&quot;,&quot;worried&quot;:&quot;/assets/mascot/worried.webp?v=2.103.5&quot;,&quot;thinking&quot;:&quot;/assets/mascot/thinking.webp?v=2.103.5&quot;,&quot;cheer&quot;:&quot;/assets/mascot/cheer.webp?v=2.103.5&quot;,&quot;love&quot;:&quot;/assets/mascot/love.webp?v=2.103.5&quot;,&quot;thumbs-up&quot;:&quot;/assets/mascot/thumbs-up.webp?v=2.103.5&quot;},&quot;lines&quot;:[&quot;Uh… Hi?&quot;,&quot;Did you really make it all the way to the bottom of the page?&quot;,&quot;Wow, you’re the first human to ever get this far!&quot;,&quot;Honestly, I don’t really know what to say… so here!&quot;],&quot;text&quot;:{&quot;skip&quot;:&quot;Skip&quot;,&quot;close&quot;:&quot;Close&quot;,&quot;beep&quot;:&quot;Beep boop! ♥&quot;,&quot;error&quot;:&quot;The gift could not open. Try again in a moment.&quot;,&quot;errorTitle&quot;:&quot;Oops&quot;,&quot;giftKicker&quot;:&quot;You made it to the very end&quot;,&quot;giftTitle&quot;:&quot;15 days of Premium, on us&quot;,&quot;giftText&quot;:&quot;On the server of your choice. Once, forever: choose wisely.&quot;,&quot;giftCta&quot;:&quot;Choose my server&quot;,&quot;giftLogin&quot;:&quot;Log in with Discord&quot;,&quot;usedTitle&quot;:&quot;This gift has already been opened&quot;,&quot;usedText&quot;:&quot;Protector only has one gift per person. Thanks for coming back to say hi!&quot;}}" title="There is something here…" aria-label="There is something here…">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3v4" /><circle cx="16" cy="3" r="1.6" /><rect x="5" y="8" width="22" height="17" rx="7" /><circle cx="12" cy="16" r="2.4" /><circle cx="20" cy="16" r="2.4" /><path d="M13 21.2c1.8 1.2 4.2 1.2 6 0" /></svg>
+  </button>
+</section>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/">
+          <img src="/assets/logo.png?v=2.103.5" alt="" width="32" height="32" loading="lazy">
+          <span>Protector</span>
+        </a>
+        <p>The security bot that keeps your Discord server standing: anti-raid, anti-nuke, bot quarantine and automatic restore.</p>
+        <details class="menu lang-menu is-up" data-menu>
+  <summary class="menu-trigger" aria-label="Language : English">
+    <span class="flag" aria-hidden="true"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><clipPath id="uk-s6"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="uk-t6"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#uk-s6)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk-t6)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg></span>    <span class="lang-code">English</span>
+    <svg class="icon chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>  </summary>
+  <div class="menu-panel" role="menu" aria-label="Language">
+    <p class="menu-label">Language</p>
+          <a class="menu-item" role="menuitemradio" aria-checked="true"
+         href="/lang/en?back=%2F" hreflang="en">
+        <span class="flag flag-lg" aria-hidden="true"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><clipPath id="uk-s7"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="uk-t7"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#uk-s7)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk-t7)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg></span>        <span class="menu-item-text">
+          <strong lang="en">English</strong>
+                  </span>
+        <svg class="icon check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>      </a>
+          <a class="menu-item" role="menuitemradio" aria-checked="false"
+         href="/lang/fr?back=%2F" hreflang="fr">
+        <span class="flag flag-lg" aria-hidden="true"><svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="3" height="2" fill="#ED2939"/><rect width="2" height="2" fill="#fff"/><rect width="1" height="2" fill="#002395"/></svg></span>        <span class="menu-item-text">
+          <strong lang="fr">Français</strong>
+          <small>French</small>        </span>
+        <svg class="icon check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>      </a>
+          <a class="menu-item" role="menuitemradio" aria-checked="false"
+         href="/lang/es?back=%2F" hreflang="es">
+        <span class="flag flag-lg" aria-hidden="true"><svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></svg></span>        <span class="menu-item-text">
+          <strong lang="es">Español</strong>
+          <small>Spanish</small>        </span>
+        <svg class="icon check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>      </a>
+          <a class="menu-item" role="menuitemradio" aria-checked="false"
+         href="/lang/de?back=%2F" hreflang="de">
+        <span class="flag flag-lg" aria-hidden="true"><svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="3" height="2" fill="#FFCE00"/><rect width="3" height="1.334" fill="#DD0000"/><rect width="3" height=".667" fill="#000"/></svg></span>        <span class="menu-item-text">
+          <strong lang="de">Deutsch</strong>
+          <small>German</small>        </span>
+        <svg class="icon check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>      </a>
+      </div>
+</details>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-product">
+        <h2 id="footer-product">Product</h2>
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/guide">Setup guide</a></li>
+          <li><a href="/status">Bot status</a></li>
+          <li><a href="/#stats">Statistics</a></li>
+          <li><a href="/docs">Documentation</a></li>
+          <li><a href="/changelog">Changelog</a></li>
+          <li><a href="/servers">Dashboard</a></li>
+          <li><a href="/security">Security tips</a></li>
+          <li><a href="/premium">Premium</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-community">
+        <h2 id="footer-community">Community</h2>
+        <ul>
+          <li><a href="https://discord.gg/GqMamT2fHm" rel="noopener" target="_blank">Support server</a></li>
+          <li><a href="/reputation">Account reputation</a></li>
+          <li><a href="/linked-roles">Verified by Protector role</a></li>
+          <li><a href="/link">Game accounts</a></li>
+          <li><a href="/appeal">Appeal a blacklist</a></li>
+          <li><a href="/join">Join the team</a></li>
+          <li><a href="https://top.gg/bot/1518768862538108979/vote" rel="noopener" target="_blank">Vote on top.gg</a></li>
+          <li><a href="https://discord.com/oauth2/authorize?client_id=1587840272858091751&permissions=8&integration_type=0&scope=bot" rel="noopener">Add to Discord</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-legal">
+        <h2 id="footer-legal">Legal</h2>
+        <ul>
+                      <li><a href="/legal/terms">Terms of use</a></li>
+                      <li><a href="/legal/privacy">Privacy</a></li>
+                      <li><a href="/legal/notice">Legal notice</a></li>
+                      <li><a href="/legal/cookies">Cookies</a></li>
+                  </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Protector. All rights reserved.</span>
+      <span>Protector is not affiliated with Discord Inc.</span>
+    </div>
+  </footer>
+
+  <div class="toaster" aria-live="polite" data-toaster></div>
+      <script src="/assets/egg.js?v=2.103.5" defer></script></body>
+</html>
