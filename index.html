@@ -21,28 +21,18 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   :root {
-    --bg: #090405;
-    --bg-2: #13080a;
-    --card: #190c0f;
-    --border: #33171b;
-    --text: #f8ecee;
-    --muted: #a38388;
-    --accent: #ff2e43;
-    --accent-2: #ff5e3a;
-    --green: #2ee69d;
-    --amber: #ffb547;
-    --red: #ff1e38;
+    --bg: #090405; --bg-2: #13080a; --card: #190c0f; --border: #33171b;
+    --text: #f8ecee; --muted: #a38388;
+    --accent: #ff2e43; --accent-2: #ff5e3a;
+    --green: #2ee69d; --amber: #ffb547; --red: #ff1e38;
     --radius: 14px;
   }
   html { scroll-behavior: smooth; }
   body {
-    background: var(--bg);
-    color: var(--text);
+    background: var(--bg); color: var(--text);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-    cursor: crosshair;
+    line-height: 1.55; -webkit-font-smoothing: antialiased;
+    overflow-x: hidden; cursor: crosshair;
   }
   #bg-canvas { position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: .75; }
   .spotlight {
@@ -103,6 +93,7 @@
     color: #fff; border: 0; position: relative; overflow: hidden;
     transition: transform .2s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease;
     box-shadow: 0 4px 16px rgba(255,46,67,.25);
+    text-decoration: none;
   }
   .btn::before {
     content: ""; position: absolute; inset: 0;
@@ -158,7 +149,7 @@
   .panel-head { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); margin-bottom: 14px; }
   .panel-head .live { display: flex; align-items: center; gap: 6px; color: var(--green); }
   .panel-head .live i { width: 7px; height: 7px; border-radius: 99px; background: var(--green); animation: pulse 1.6s infinite; box-shadow: 0 0 8px var(--green); }
-  .log-feed { display: grid; gap: 9px; max-height: 320px; overflow-y: auto; scrollbar-width: thin; }
+  .log-feed { display: grid; gap: 9px; max-height: 280px; overflow-y: auto; scrollbar-width: thin; }
   .log-feed::-webkit-scrollbar { width: 5px; }
   .log-feed::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }
   .log-row {
@@ -310,7 +301,7 @@
 
   footer { border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: 13px; }
   .foot-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-  footer a { color: var(--accent); transition: color .2s; }
+  footer a { color: var(--accent); transition: color .2s; text-decoration: none; }
   footer a:hover { color: var(--text); }
 
   @media (max-width: 940px) {
@@ -361,7 +352,7 @@
       </ul>
       <div style="display:flex; gap:12px; flex-wrap:wrap;">
         <a class="btn" href="https://discord.com/oauth2/authorize?client_id=1587840272858091751&permissions=8&integration_type=0&scope=bot" target="_blank" rel="noopener">Add Protector</a>
-        <a href="#dashboard" class="btn btn-ghost">View dashboard</a>
+        <a href="https://discord.gg/Qcgn9yNRH6" target="_blank" rel="noopener" class="btn btn-ghost">Join support server</a>
       </div>
       <div class="hero-stats">
         <div><strong id="srv-count">11 809</strong><span>servers protected</span></div>
@@ -427,4 +418,405 @@
       <ul class="checklist" style="margin-top:20px;">
         <li>The site never touches your server</li>
         <li>Critical protections stay locked</li>
-        <li>
+        <li>Everything is logged</li>
+      </ul>
+      <div style="display:flex; gap:8px; margin-top:20px; flex-wrap:wrap;">
+        <button class="btn btn-ghost" onclick="simulateAttack('raid')">💥 Simulate raid</button>
+        <button class="btn btn-ghost" onclick="simulateAttack('nuke')">🚨 Simulate nuke</button>
+      </div>
+    </div>
+    <div class="dash-card">
+      <h4>Radiant Squad <span>1 284 members · connected</span></h4>
+      <div class="toggle-row"><div>Anti-raid<small>Locks the server during a wave of joins</small></div><div class="switch locked" data-locked="true"></div></div>
+      <div class="toggle-row"><div>Anti-nuke<small>Neutralizes the attacker and restores the structure</small></div><div class="switch locked" data-locked="true"></div></div>
+      <div class="toggle-row"><div>Anti-spam<small>Blocks flooding, mass mentions, giant messages</small></div><div class="switch locked" data-locked="true"></div></div>
+      <div class="toggle-row"><div>NSFW filter<small>Blocks explicit text and images</small></div><div class="switch" data-toggle></div></div>
+      <div class="toggle-row"><div>Event log<small>Records every change to the server</small></div><div class="switch" data-toggle></div></div>
+      <div class="toggle-row"><div>Outgoing webhook<small>Premium — sends incidents to your server</small></div><div class="switch off" data-toggle></div></div>
+      <div style="margin-top:14px; font-size:11.5px; color:var(--muted);">Every request is checked again by Protector on Discord</div>
+    </div>
+  </div>
+</section>
+
+<section id="stats">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Protector in numbers</div>
+      <h2>Protector statistics</h2>
+      <p>What Protector did in the last 30 days, across all servers. Totals only: no server name, no member.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="num" id="stat-sanctions">41 266 255</div>
+        <div class="lbl">Sanctions</div>
+        <div class="subrow">25 255 warns · 18 236 mutes · 10 243 kicks · 12 532 bans</div>
+      </div>
+      <div class="stat-card">
+        <div class="num">689</div>
+        <div class="lbl">Automatic</div>
+        <div class="subrow">2 % of sanctions, taken by Protector</div>
+        <div class="bar"><i style="width:2%"></i></div>
+      </div>
+      <div class="stat-card">
+        <div class="num" id="stat-attacks">2 175 168</div>
+        <div class="lbl">Attacks blocked</div>
+        <div class="subrow">168 raids · 453 nukes · busiest day: 2226</div>
+        <div class="bar"><i style="width:78%"></i></div>
+      </div>
+    </div>
+
+    <div class="sim-box">
+      <div class="sim-head">
+        <div>
+          <h3>Attack simulation sandbox</h3>
+          <div style="font-size:12.5px; color:var(--muted); margin-top:4px;">See Protector respond in real time — nothing touches a real server.</div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-ghost" onclick="simulateAttack('raid')">Raid wave</button>
+          <button class="btn btn-ghost" onclick="simulateAttack('nuke')">Nuke attempt</button>
+          <button class="btn btn-ghost" onclick="simulateAttack('scam')">Scam link</button>
+          <button class="btn btn-ghost" onclick="simulateAttack('impersonation')">Impersonation</button>
+        </div>
+      </div>
+      <div class="sim-log" id="sim-log">
+        <div><span class="t">[00:00:00]</span> <span class="info">sandbox ready — pick an attack above</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="setup">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Getting started</div>
+      <h2>Protected in under a minute.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Add Protector</h3><p>Invite it to your server and move its role to the top of the list.</p></div>
+      <div class="step"><div class="n">02</div><h3>Run <span class="code-inline">/autoconfig</span></h3><p>Pick a protection level: modules, log channel and verification set themselves up.</p></div>
+      <div class="step"><div class="n">03</div><h3>Fine-tune anytime</h3><p>Adjust each module with <span class="code-inline">,config</span> on Discord, or from the dashboard.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">FAQ</div>
+      <h2>What people ask us.</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Is Protector really free?</summary><p>Yes. All protection, moderation (AI included) and management features are free, with no member limit. Premium plans only add optional tools, such as real-time analysis or the outgoing webhook.</p></details>
+      <details><summary>Why must the Protector role be at the top?</summary><p>Discord never lets a role act on a role above it. If Protector's role is too low, it can neither punish an attacker nor restore your channels. The /diagnostic command tells you exactly what is missing.</p></details>
+      <details><summary>Can a rogue administrator turn the protections off?</summary><p>No. Anti-raid, anti-nuke, anti-spam, anti-webhook, bot quarantine and coordinated raid detection can only be changed by the server owner, or by a security role that only the owner can give.</p></details>
+      <details><summary>Can the dashboard be used against my server?</summary><p>The site has no direct access to Discord. It stores a request, which Protector picks up, checks again on Discord (membership, permissions, protected modules), then applies or refuses.</p></details>
+      <details><summary>What happens if my server gets nuked?</summary><p>Protector strips the attacker's powers, alerts the owner, then rebuilds channels, roles, permissions and recent messages from its latest backup.</p></details>
+      <details><summary>What data does Protector keep?</summary><p>Only what it needs: your server configuration, the moderation record and structure backups. Messages are analyzed in real time without being stored, except for the cases detailed in our <a href="privacy.html" style="color:var(--accent);">Privacy Policy</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-box">
+      <h2>Don't let the next raid decide for you.</h2>
+      <p>Add Protector, run /autoconfig, and your server is protected before your break is over.</p>
+      <a class="btn" href="https://discord.com/oauth2/authorize?client_id=1587840272858091751&permissions=8&integration_type=0&scope=bot" target="_blank" rel="noopener">Add Protector</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-inner">
+    <div>Protector · Discord security bot</div>
+    <div>
+      <a href="terms.html">Terms of Service</a> ·
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="https://discord.gg/Qcgn9yNRH6" target="_blank" rel="noopener">Support</a> ·
+      <a href="https://discord.com/oauth2/authorize?client_id=1587840272858091751&permissions=8&integration_type=0&scope=bot" target="_blank" rel="noopener">Add to Discord</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ---------- background particle network ----------
+(() => {
+  const canvas = document.getElementById("bg-canvas");
+  const ctx = canvas.getContext("2d");
+  let W, H, particles = [];
+  const MOUSE = { x: -9999, y: -9999 };
+
+  function resize() {
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+  }
+  window.addEventListener("resize", resize);
+  resize();
+
+  function spawn(n) {
+    particles = [];
+    for (let i = 0; i < n; i++) {
+      particles.push({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        vx: (Math.random() - .5) * .4,
+        vy: (Math.random() - .5) * .4,
+        r: Math.random() * 1.6 + .4
+      });
+    }
+  }
+  spawn(Math.min(120, Math.floor(W * H / 14000)));
+
+  function tick() {
+    ctx.clearRect(0, 0, W, H);
+    for (const p of particles) {
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0 || p.x > W) p.vx *= -1;
+      if (p.y < 0 || p.y > H) p.vy *= -1;
+      const dx = p.x - MOUSE.x, dy = p.y - MOUSE.y;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist < 140) {
+        p.x += dx / dist * .6;
+        p.y += dy / dist * .6;
+      }
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(255,46,67,.7)";
+      ctx.fill();
+    }
+    // connect nearby
+    for (let i = 0; i < particles.length; i++) {
+      for (let j = i + 1; j < particles.length; j++) {
+        const dx = particles[i].x - particles[j].x;
+        const dy = particles[i].y - particles[j].y;
+        const d2 = dx * dx + dy * dy;
+        if (d2 < 140 * 140) {
+          ctx.strokeStyle = `rgba(255,46,67,${.12 * (1 - d2 / (140 * 140))})`;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(particles[i].x, particles[i].y);
+          ctx.lineTo(particles[j].x, particles[j].y);
+          ctx.stroke();
+        }
+      }
+    }
+    requestAnimationFrame(tick);
+  }
+  tick();
+
+  window.addEventListener("mousemove", e => {
+    MOUSE.x = e.clientX; MOUSE.y = e.clientY;
+  });
+})();
+
+// spotlight
+const spot = document.getElementById("spotlight");
+window.addEventListener("mousemove", e => {
+  spot.style.left = e.clientX + "px";
+  spot.style.top = e.clientY + "px";
+});
+
+// click ripple
+window.addEventListener("click", e => {
+  const r = document.createElement("div");
+  r.className = "ripple";
+  r.style.left = e.clientX + "px";
+  r.style.top = e.clientY + "px";
+  r.style.width = "16px";
+  r.style.height = "16px";
+  document.body.appendChild(r);
+  setTimeout(() => r.remove(), 600);
+});
+
+// magnetic button shine
+document.querySelectorAll(".btn").forEach(b => {
+  b.addEventListener("mousemove", e => {
+    const rect = b.getBoundingClientRect();
+    b.style.setProperty("--bx", ((e.clientX - rect.left) / rect.width * 100) + "%");
+    b.style.setProperty("--by", ((e.clientY - rect.top) / rect.height * 100) + "%");
+  });
+});
+
+// tilt hero card
+const card = document.getElementById("hero-panel");
+card.addEventListener("mousemove", e => {
+  const rect = card.getBoundingClientRect();
+  const rx = ((e.clientY - rect.top) / rect.height - .5) * -10;
+  const ry = ((e.clientX - rect.left) / rect.width - .5) * 10;
+  card.style.transform = `perspective(1000px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+  card.style.setProperty("--cx", ((e.clientX - rect.left) / rect.width * 100) + "%");
+  card.style.setProperty("--cy", ((e.clientY - rect.top) / rect.height * 100) + "%");
+});
+card.addEventListener("mouseleave", () => card.style.transform = "");
+
+// feature card cursor spotlight
+document.querySelectorAll(".feat").forEach(f => {
+  f.addEventListener("mousemove", e => {
+    const rect = f.getBoundingClientRect();
+    f.style.setProperty("--fx", ((e.clientX - rect.left) / rect.width * 100) + "%");
+    f.style.setProperty("--fy", ((e.clientY - rect.top) / rect.height * 100) + "%");
+  });
+});
+
+// ---------- data ----------
+const servers = [
+  ["YGG Young Go Gettas","90 151"],["Cubex Interactive","26 308"],["Missition Server","14 687"],
+  ["Asylum | Games & Giveaways","12 686"],["Modern Wars","12 532"],["Phantom Softworks ☃️","11 973"],
+  ["Nightingale Roleplay V1","11 783"],["Viso Community Hub","9 945"],["Vault","9 721"],
+  ["𝓞𝓷𝓵𝔂𝓑𝓸𝓽𝓼","9 714"],["qShadow Community [GOTH]","9 434"],["LARP","8 942"],
+  ["Toolbox Hub","8 738"],["C.D NOVA","8 456"],["halfbrain","8 454"],["Costa Dorada®","7 508"],
+  ["Cyto's Domain","6 844"],["bloxxia.de","6 566"],["DANS ADBS","6 258"],["Arkoholics United","5 546"],
+  ["DinoStudioz","5 467"],["GTA VI COMMUNITY","5 346"],["5minit","5 301"],["AKAMA🔮","5 225"]
+];
+const grid = document.getElementById("server-grid");
+servers.forEach(([name, count]) => {
+  const initials = name.replace(/[^\w]/g, "").slice(0, 2).toUpperCase();
+  const el = document.createElement("div");
+  el.className = "server";
+  el.innerHTML = `<div class="ico">${initials}</div><div><b>${name}</b><small>${count} members</small></div>`;
+  grid.appendChild(el);
+});
+
+// features
+const features = [
+  { icon: "🚫", title: "Anti-raid", cat: "protection", desc: "A wave of joins? The server locks down and brand-new accounts stay outside." },
+  { icon: "💥", title: "Anti-nuke and restore", cat: "protection", desc: "Channels or roles deleted in a row: the attacker loses their powers, then structure is rebuilt." },
+  { icon: "🤖", title: "Bot quarantine", cat: "protection", desc: "Every new bot joins with no permissions until the owner approves it." },
+  { icon: "✅", title: "Member verification", cat: "protection", desc: "Button or image captcha: new members see nothing until verified." },
+  { icon: "🌊", title: "Anti-spam and coordinated raids", cat: "moderation", desc: "Flooding, mass mentions, giant messages and the same text posted by several accounts." },
+  { icon: "🎣", title: "Anti-phishing", cat: "moderation", desc: "Fake Nitro, account stealers and lookalike domains removed before the first click." },
+  { icon: "🔒", title: "Protected modules", cat: "management", desc: "Critical protections can only be turned off by the owner or security role." },
+  { icon: "🔞", title: "NSFW filter", cat: "moderation", desc: "Explicit text and images blocked, with on-device image analysis." },
+  { icon: "🛡", title: "Staff guard", cat: "management", desc: "A sensitive role given to a risky account is taken back." },
+  { icon: "👤", title: "Anti-impersonation", cat: "moderation", desc: "Copies of staff names or avatars are spotted." },
+  { icon: "📜", title: "Event log", cat: "management", desc: "13 categories, with the author of every change." },
+  { icon: "💾", title: "Backups", cat: "management", desc: "Roles, channels, permissions and messages, restorable on demand." }
+];
+const featGrid = document.getElementById("feat-grid");
+features.forEach(f => {
+  const el = document.createElement("div");
+  el.className = "feat";
+  el.dataset.cat = f.cat;
+  el.innerHTML = `<div class="icon">${f.icon}</div><h3>${f.title}</h3><p>${f.desc}</p>`;
+  featGrid.appendChild(el);
+});
+document.querySelectorAll(".feat").forEach(f => {
+  f.addEventListener("mousemove", e => {
+    const rect = f.getBoundingClientRect();
+    f.style.setProperty("--fx", ((e.clientX - rect.left) / rect.width * 100) + "%");
+    f.style.setProperty("--fy", ((e.clientY - rect.top) / rect.height * 100) + "%");
+  });
+});
+
+let currentFilter = "all";
+function filterFeats() {
+  const q = document.getElementById("feat-search").value.toLowerCase();
+  document.querySelectorAll(".feat").forEach(f => {
+    const text = f.textContent.toLowerCase();
+    const cat = f.dataset.cat;
+    const okFilter = currentFilter === "all" || cat === currentFilter;
+    const okQuery = !q || text.includes(q);
+    f.classList.toggle("hidden", !(okFilter && okQuery));
+  });
+}
+function setFilter(f) {
+  currentFilter = f;
+  document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b.dataset.f === f));
+  filterFeats();
+}
+
+// toggles
+document.querySelectorAll(".switch[data-toggle]").forEach(s => s.addEventListener("click", () => s.classList.toggle("off")));
+
+// live counter drift
+let srvCount = 11809, memCount = 1129415;
+setInterval(() => {
+  srvCount += Math.random() < .5 ? 1 : 0;
+  memCount += Math.floor(Math.random() * 40);
+  document.getElementById("srv-count").textContent = srvCount.toLocaleString("fr-FR").replace(/\u202f/g, " ");
+  document.getElementById("mem-count").textContent = memCount.toLocaleString("fr-FR").replace(/\u202f/g, " ");
+  document.getElementById("trust-count").textContent = document.getElementById("srv-count").textContent + " servers protected right now";
+}, 4000);
+
+setInterval(() => {
+  const a = document.getElementById("stat-attacks");
+  const cur = parseInt(a.textContent.replace(/\s/g, ""), 10);
+  a.textContent = (cur + Math.floor(Math.random() * 15)).toLocaleString("fr-FR").replace(/\u202f/g, " ");
+}, 3000);
+
+let minutes = 4;
+setInterval(() => {
+  minutes = (minutes % 10) + 1;
+  document.getElementById("backup-chip").textContent = `Backup · ${minutes} min ago`;
+}, 60000);
+
+// log feed
+const feedItems = [
+  ["Server protected", "Raid blocked — 48 accounts created yesterday stopped at the door", "ok"],
+  ["Bot quarantined", "NukeBot is waiting for the owner's approval", "warn"],
+  ["Scam link removed", "Fake Nitro posted in #general", "ok"],
+  ["Channels restored", "12 channels and their permissions rebuilt", "ok"],
+  ["Impersonation detected", "An account copied a moderator's name", "bad"],
+  ["Webhook deleted", "It was posting spam in #announcements", "ok"],
+];
+const feed = document.getElementById("log-feed");
+feedItems.forEach(([t, d, tag]) => {
+  const el = document.createElement("div");
+  el.className = "log-row";
+  el.innerHTML = `<div><b>${t}</b><small>${d}</small></div><span class="tag ${tag}">${tag.toUpperCase()}</span>`;
+  feed.appendChild(el);
+});
+
+// sandbox simulation
+const simScenarios = {
+  raid: [
+    ["info", "raid wave detected — 34 joins in 8s"],
+    ["warn", "auto-lockdown engaged on all channels"],
+    ["ok", "34 new accounts rejected at the door"],
+    ["ok", "verification challenge activated"],
+    ["ok", "raid stopped — server unlocked after 90s"],
+  ],
+  nuke: [
+    ["info", "admin burst-delete detected on 4 channels"],
+    ["bad", "attacker roles stripped — anti-nuke engaged"],
+    ["ok", "12 channels restored from backup (t-6m)"],
+    ["ok", "2 roles recreated, permissions rebuilt"],
+    ["ok", "attacker quarantined and reported to owner"],
+  ],
+  scam: [
+    ["info", "suspicious link posted in #general"],
+    ["bad", "domain matched known Nitro phish list"],
+    ["ok", "message deleted, author muted 10 min"],
+    ["ok", "link domain added to server blocklist"],
+  ],
+  impersonation: [
+    ["info", "new member renamed to match staff"],
+    ["warn", "avatar matched moderator @sora"],
+    ["ok", "nickname reset, message flagged in log"],
+  ],
+};
+const simLog = document.getElementById("sim-log");
+function simulateAttack(type) {
+  const steps = simScenarios[type] || [];
+  let i = 0;
+  const startTime = Date.now();
+  const push = () => {
+    if (i >= steps.length) return;
+    const [cls, text] = steps[i++];
+    const t = ((Date.now() - startTime) / 1000).toFixed(2).padStart(5, "0");
+    const row = document.createElement("div");
+    row.innerHTML = `<span class="t">[${t}s]</span> <span class="${cls}">${text}</span>`;
+    simLog.appendChild(row);
+    simLog.scrollTop = simLog.scrollHeight;
+    setTimeout(push, 400 + Math.random() * 300);
+  };
+  push();
+}
+
+// invite helper
+function inviteBot() {
+  window.open("https://discord.com/oauth2/authorize?client_id=1587840272858091751&permissions=8&integration_type=0&scope=bot", "_blank");
+}
+</script>
+</body>
+</html>
